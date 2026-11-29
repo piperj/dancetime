@@ -600,7 +600,7 @@
     "Gents Closed Gold Multi S2 Int'l Ballroom (W,T,VW,F,Q)",
     "Closed Sr Scholarship Full Silver  S1 M/F Int'l Ballroom (W,T,Q)",
     "Open Sr1 Sr 2 Scholarship S1 Int'l Ballroom (W,T,F,Q)",
-    "Open Amateur AD AM/AM Int'l Latin Championship #NR (CC,S,PD,R,J)",
+    "Open Amateur AD AM/AM Int'l Latin Championship #NR (CC,S,R,PD,J)",
     "Closed Sr Scholarship Full Gold S2 M/F Int'l Ballroom (W,T,Q)",
     "Sr Open S1 Int'l Ballroom Championship (W,T,Q)",
     "Top Solo Grand Prix LG- Open Variable",
@@ -824,7 +824,6 @@
     "Open Sr1 Sr 2 Scholarship S1 Amer. Smooth #NR (W,T,F,VW)",
     "Open Sr3 Sr4 Scholarship S4 Amer. Smooth #NR (W,T,F)",
     "Closed Gold Scholarship C Amer. Smooth (W,T,F)",
-    "L-S1 Full Bronze Int'l Rumba",
     "L-S1 Pre Bronze Int'l Cha Cha",
     "L-A Pre Bronze Int'l Cha Cha",
     "L-S1 Open Gold Star 1 Int'l Cha Cha",
@@ -832,12 +831,10 @@
     "L-S1 Pre Bronze Int'l Samba",
     "L-A Pre Bronze Int'l Samba",
     "L-S1 Open Gold Star 1 Int'l Samba",
-    "L-S2 Gold Star 1 Int'l Samba",
     "L-S1 Pre Bronze Int'l Rumba",
     "L-C Proficiency Int'l Rumba /P",
     "L-A Pre Bronze Int'l Rumba",
     "L-S1 Open Gold Star 1 Int'l Rumba",
-    "L-S2 Gold Star 1 Int'l Rumba",
     "L-S1 Pre Bronze Int'l Paso Doble",
     "L-S1 Open Gold Star 1 Int'l Paso Doble",
     "L-S2 Gold Star 1 Int'l Paso Doble",
@@ -860,10 +857,15 @@
     "L-S2 Gold Star 2 Int'l Jive",
     "L-A Full Bronze Int'l Cha Cha",
     "L-B Intermediate Bronze Int'l Cha Cha",
+    "L-S1 Full Bronze Int'l Cha Cha",
     "L-A Full Bronze Int'l Samba",
     "L-B Intermediate Bronze Int'l Samba",
+    "L-S1 Full Bronze Int'l Samba",
+    "L-S2 Gold Star 1 Int'l Samba",
     "L-A Full Bronze Int'l Rumba",
     "L-B Intermediate Bronze Int'l Rumba",
+    "L-S1 Full Bronze Int'l Rumba",
+    "L-S2 Gold Star 1 Int'l Rumba",
     "Closed Bronze Multi Dance S1 M/F Int'l Latin (CC,S,R)",
     "Closed Bronze Multi Dance A M/F Int'l Latin (CC,S,R)",
     "Closed Bronze Multi Dance B M/F Int'l Latin (CC,S,R)",
@@ -7850,7 +7852,7 @@
           "bib": "316",
           "studio": "La Vida Dance",
           "event": 518,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Mary Clark-Bartlett",
@@ -7858,7 +7860,7 @@
           "bib": "109",
           "studio": "Arete Dance Center",
           "event": 519,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Alexander Novikov",
@@ -7866,7 +7868,7 @@
           "bib": "142",
           "studio": "Edelweiss Premier Ballroom",
           "event": 520,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -7883,7 +7885,7 @@
           "bib": "316",
           "studio": "La Vida Dance",
           "event": 521,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Mary Clark-Bartlett",
@@ -7891,7 +7893,7 @@
           "bib": "109",
           "studio": "Arete Dance Center",
           "event": 522,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Alexander Novikov",
@@ -7899,7 +7901,7 @@
           "bib": "142",
           "studio": "Edelweiss Premier Ballroom",
           "event": 523,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -7916,7 +7918,7 @@
           "bib": "316",
           "studio": "La Vida Dance",
           "event": 524,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Alexander Novikov",
@@ -7924,7 +7926,7 @@
           "bib": "142",
           "studio": "Edelweiss Premier Ballroom",
           "event": 525,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -7941,7 +7943,7 @@
           "bib": "316",
           "studio": "La Vida Dance",
           "event": 526,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Mary Clark-Bartlett",
@@ -7949,7 +7951,7 @@
           "bib": "109",
           "studio": "Arete Dance Center",
           "event": 527,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Alexander Novikov",
@@ -7957,7 +7959,7 @@
           "bib": "142",
           "studio": "Edelweiss Premier Ballroom",
           "event": 528,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -7974,7 +7976,7 @@
           "bib": "316",
           "studio": "La Vida Dance",
           "event": 529,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Mary Clark-Bartlett",
@@ -7982,7 +7984,7 @@
           "bib": "109",
           "studio": "Arete Dance Center",
           "event": 530,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Alexander Novikov",
@@ -7990,7 +7992,7 @@
           "bib": "142",
           "studio": "Edelweiss Premier Ballroom",
           "event": 531,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8007,7 +8009,7 @@
           "bib": "305",
           "studio": "Arete Dance Center",
           "event": 532,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Buzz Blanton",
@@ -8015,7 +8017,7 @@
           "bib": "316",
           "studio": "La Vida Dance",
           "event": 533,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8032,7 +8034,7 @@
           "bib": "305",
           "studio": "Arete Dance Center",
           "event": 534,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8049,7 +8051,7 @@
           "bib": "305",
           "studio": "Arete Dance Center",
           "event": 535,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8066,7 +8068,7 @@
           "bib": "305",
           "studio": "Arete Dance Center",
           "event": 536,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8083,7 +8085,7 @@
           "bib": "305",
           "studio": "Arete Dance Center",
           "event": 537,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8100,7 +8102,7 @@
           "bib": "316",
           "studio": "La Vida Dance",
           "event": 538,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Mary Clark-Bartlett",
@@ -8108,7 +8110,7 @@
           "bib": "109",
           "studio": "Arete Dance Center",
           "event": 539,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Alexander Novikov",
@@ -8116,7 +8118,7 @@
           "bib": "142",
           "studio": "Edelweiss Premier Ballroom",
           "event": 540,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8133,7 +8135,7 @@
           "bib": "316",
           "studio": "La Vida Dance",
           "event": 541,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Mary Clark-Bartlett",
@@ -8141,7 +8143,7 @@
           "bib": "109",
           "studio": "Arete Dance Center",
           "event": 542,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Alexander Novikov",
@@ -8149,7 +8151,7 @@
           "bib": "142",
           "studio": "Edelweiss Premier Ballroom",
           "event": 543,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8166,7 +8168,7 @@
           "bib": "316",
           "studio": "La Vida Dance",
           "event": 544,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Alexander Novikov",
@@ -8174,7 +8176,7 @@
           "bib": "142",
           "studio": "Edelweiss Premier Ballroom",
           "event": 545,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8191,7 +8193,7 @@
           "bib": "316",
           "studio": "La Vida Dance",
           "event": 546,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Mary Clark-Bartlett",
@@ -8199,7 +8201,7 @@
           "bib": "109",
           "studio": "Arete Dance Center",
           "event": 547,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Alexander Novikov",
@@ -8207,7 +8209,7 @@
           "bib": "142",
           "studio": "Edelweiss Premier Ballroom",
           "event": 548,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8224,7 +8226,7 @@
           "bib": "316",
           "studio": "La Vida Dance",
           "event": 549,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Mary Clark-Bartlett",
@@ -8232,7 +8234,7 @@
           "bib": "109",
           "studio": "Arete Dance Center",
           "event": 550,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Alexander Novikov",
@@ -8240,7 +8242,7 @@
           "bib": "142",
           "studio": "Edelweiss Premier Ballroom",
           "event": 551,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8257,7 +8259,7 @@
           "bib": "316",
           "studio": "La Vida Dance",
           "event": 552,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Mary Clark-Bartlett",
@@ -8265,7 +8267,7 @@
           "bib": "109",
           "studio": "Arete Dance Center",
           "event": 553,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Alexander Novikov",
@@ -8273,7 +8275,7 @@
           "bib": "142",
           "studio": "Edelweiss Premier Ballroom",
           "event": 554,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8290,7 +8292,7 @@
           "bib": "316",
           "studio": "La Vida Dance",
           "event": 555,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Mary Clark-Bartlett",
@@ -8298,7 +8300,7 @@
           "bib": "109",
           "studio": "Arete Dance Center",
           "event": 556,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Alexander Novikov",
@@ -8306,7 +8308,7 @@
           "bib": "142",
           "studio": "Edelweiss Premier Ballroom",
           "event": 557,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8323,7 +8325,7 @@
           "bib": "316",
           "studio": "La Vida Dance",
           "event": 558,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Alexander Novikov",
@@ -8331,7 +8333,7 @@
           "bib": "142",
           "studio": "Edelweiss Premier Ballroom",
           "event": 559,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8348,7 +8350,7 @@
           "bib": "316",
           "studio": "La Vida Dance",
           "event": 560,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Mary Clark-Bartlett",
@@ -8356,7 +8358,7 @@
           "bib": "109",
           "studio": "Arete Dance Center",
           "event": 561,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Alexander Novikov",
@@ -8364,7 +8366,7 @@
           "bib": "142",
           "studio": "Edelweiss Premier Ballroom",
           "event": 562,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8381,7 +8383,7 @@
           "bib": "316",
           "studio": "La Vida Dance",
           "event": 563,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Mary Clark-Bartlett",
@@ -8389,7 +8391,7 @@
           "bib": "109",
           "studio": "Arete Dance Center",
           "event": 564,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Alexander Novikov",
@@ -8397,7 +8399,7 @@
           "bib": "142",
           "studio": "Edelweiss Premier Ballroom",
           "event": 565,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8414,7 +8416,7 @@
           "bib": "305",
           "studio": "Arete Dance Center",
           "event": 566,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Larry Donahue",
@@ -8422,7 +8424,7 @@
           "bib": "324",
           "studio": "Galaxy",
           "event": 567,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8439,7 +8441,7 @@
           "bib": "305",
           "studio": "Arete Dance Center",
           "event": 568,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Larry Donahue",
@@ -8447,7 +8449,7 @@
           "bib": "324",
           "studio": "Galaxy",
           "event": 569,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8464,7 +8466,7 @@
           "bib": "305",
           "studio": "Arete Dance Center",
           "event": 570,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Larry Donahue",
@@ -8472,7 +8474,7 @@
           "bib": "324",
           "studio": "Galaxy",
           "event": 571,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8489,7 +8491,7 @@
           "bib": "305",
           "studio": "Arete Dance Center",
           "event": 572,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Larry Donahue",
@@ -8497,7 +8499,7 @@
           "bib": "324",
           "studio": "Galaxy",
           "event": 573,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8514,7 +8516,7 @@
           "bib": "305",
           "studio": "Arete Dance Center",
           "event": 574,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Larry Donahue",
@@ -8522,7 +8524,7 @@
           "bib": "324",
           "studio": "Galaxy",
           "event": 575,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8539,7 +8541,7 @@
           "bib": "316",
           "studio": "La Vida Dance",
           "event": 576,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Mary Clark-Bartlett",
@@ -8547,7 +8549,7 @@
           "bib": "109",
           "studio": "Arete Dance Center",
           "event": 577,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Larry Donahue",
@@ -8555,7 +8557,7 @@
           "bib": "324",
           "studio": "Galaxy",
           "event": 578,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Alexander Novikov",
@@ -8563,7 +8565,7 @@
           "bib": "142",
           "studio": "Edelweiss Premier Ballroom",
           "event": 579,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8580,7 +8582,7 @@
           "bib": "305",
           "studio": "Arete Dance Center",
           "event": 580,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Larry Donahue",
@@ -8588,7 +8590,7 @@
           "bib": "324",
           "studio": "Galaxy",
           "event": 581,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8605,7 +8607,7 @@
           "bib": "305",
           "studio": "Arete Dance Center",
           "event": 582,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Mary Clark-Bartlett",
@@ -8613,7 +8615,7 @@
           "bib": "109",
           "studio": "Arete Dance Center",
           "event": 583,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Larry Donahue",
@@ -8621,7 +8623,7 @@
           "bib": "324",
           "studio": "Galaxy",
           "event": 584,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8638,7 +8640,7 @@
           "bib": "318",
           "studio": "Peak Dance Center-Adzhubei-Chantry",
           "event": 585,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8655,7 +8657,7 @@
           "bib": "305",
           "studio": "Arete Dance Center",
           "event": 586,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Larry Donahue",
@@ -8663,7 +8665,7 @@
           "bib": "324",
           "studio": "Galaxy",
           "event": 587,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8680,7 +8682,7 @@
           "bib": "101",
           "studio": "Leon Dance",
           "event": 588,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Christi Kale",
@@ -8688,7 +8690,7 @@
           "bib": "135",
           "studio": "Dancing Light Studios",
           "event": 588,
-          "result": ""
+          "result": "3"
         }
       ]
     },
@@ -8700,12 +8702,20 @@
       "round": "Final",
       "entries": [
         {
+          "competitor1": "Igor Colac",
+          "competitor2": "Roxane Milotti",
+          "bib": "152",
+          "studio": "South Bay Dance Center",
+          "event": 589,
+          "result": "2"
+        },
+        {
           "competitor1": "Nicolas Gastelum",
           "competitor2": "Hanna Pierce",
           "bib": "114",
           "studio": "FADS Ahwatukee",
           "event": 589,
-          "result": ""
+          "result": "3"
         },
         {
           "competitor1": "David Nyemchek jr",
@@ -8713,7 +8723,7 @@
           "bib": "147",
           "studio": "Nyemchek/Nyemchek",
           "event": 589,
-          "result": ""
+          "result": "1"
         }
       ]
     },
@@ -8730,7 +8740,7 @@
           "bib": "153",
           "studio": "FADS Diamond Bar-Boris Basin",
           "event": 590,
-          "result": ""
+          "result": "2"
         },
         {
           "competitor1": "Egor Bezukladnikov",
@@ -8738,7 +8748,7 @@
           "bib": "132",
           "studio": "Best Dance Studio",
           "event": 590,
-          "result": ""
+          "result": "3"
         },
         {
           "competitor1": "Danylo Dobrovolskyi",
@@ -8746,7 +8756,7 @@
           "bib": "105",
           "studio": "FADS-North Scottsdale",
           "event": 590,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Kristina Kuvshynov",
@@ -8754,7 +8764,7 @@
           "bib": "109",
           "studio": "Arete Dance Center",
           "event": 590,
-          "result": ""
+          "result": "4"
         }
       ]
     },
@@ -8771,7 +8781,7 @@
           "bib": "103",
           "studio": "Master Dance Club",
           "event": 591,
-          "result": ""
+          "result": "2"
         },
         {
           "competitor1": "Sam Enriquez",
@@ -8779,7 +8789,7 @@
           "bib": "111",
           "studio": "Vivre Dance Studio",
           "event": 591,
-          "result": ""
+          "result": "7"
         },
         {
           "competitor1": "Jefferson Estoya",
@@ -8787,7 +8797,7 @@
           "bib": "133",
           "studio": "FADS Chandler",
           "event": 591,
-          "result": ""
+          "result": "3"
         },
         {
           "competitor1": "Annika Johnson",
@@ -8795,7 +8805,7 @@
           "bib": "123",
           "studio": "Arthur Murray Reno",
           "event": 591,
-          "result": ""
+          "result": "5"
         },
         {
           "competitor1": "Zsolt Katona",
@@ -8803,7 +8813,7 @@
           "bib": "131",
           "studio": "Sizzling Latin",
           "event": 591,
-          "result": ""
+          "result": "6"
         },
         {
           "competitor1": "David Nyemchek jr",
@@ -8811,7 +8821,7 @@
           "bib": "147",
           "studio": "Nyemchek/Nyemchek",
           "event": 591,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Alexander Whyatt",
@@ -8819,7 +8829,7 @@
           "bib": "136",
           "studio": "Dance Daly Ballroom",
           "event": 591,
-          "result": ""
+          "result": "4"
         }
       ]
     },
@@ -8836,7 +8846,7 @@
           "bib": "131",
           "studio": "Sizzling Latin",
           "event": 592,
-          "result": ""
+          "result": "5"
         },
         {
           "competitor1": "Angela Kuryshova",
@@ -8844,7 +8854,7 @@
           "bib": "127",
           "studio": "FADS-Samokhin",
           "event": 592,
-          "result": ""
+          "result": "3"
         },
         {
           "competitor1": "Kateryna Kyrylenko",
@@ -8852,7 +8862,7 @@
           "bib": "140",
           "studio": "Andrii Voloshko",
           "event": 592,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Ivan Malkov",
@@ -8860,7 +8870,7 @@
           "bib": "116",
           "studio": "FADS Diamond Bar",
           "event": 592,
-          "result": ""
+          "result": "4"
         },
         {
           "competitor1": "Elena Nesterova",
@@ -8868,7 +8878,7 @@
           "bib": "102",
           "studio": "Infinite",
           "event": 592,
-          "result": ""
+          "result": "2"
         }
       ]
     },
@@ -8909,7 +8919,7 @@
           "bib": "114",
           "studio": "FADS Ahwatukee",
           "event": 593,
-          "result": ""
+          "result": "8"
         },
         {
           "competitor1": "Annika Johnson",
@@ -8925,7 +8935,7 @@
           "bib": "109",
           "studio": "Arete Dance Center",
           "event": 593,
-          "result": ""
+          "result": "7"
         },
         {
           "competitor1": "Melinda Piekstra",
@@ -8958,7 +8968,7 @@
           "bib": "132",
           "studio": "Best Dance Studio",
           "event": 593,
-          "result": ""
+          "result": "5"
         },
         {
           "competitor1": "Igor Colac",
@@ -8966,7 +8976,7 @@
           "bib": "152",
           "studio": "South Bay Dance Center",
           "event": 593,
-          "result": ""
+          "result": "1"
         },
         {
           "competitor1": "Oleksandra Fedorova",
@@ -8974,7 +8984,7 @@
           "bib": "101",
           "studio": "Ihnatov-Fedorova",
           "event": 593,
-          "result": ""
+          "result": "2"
         },
         {
           "competitor1": "Nicolas Gastelum",
@@ -8990,7 +9000,7 @@
           "bib": "123",
           "studio": "Arthur Murray Reno",
           "event": 593,
-          "result": ""
+          "result": "6"
         },
         {
           "competitor1": "Kristina Kuvshynov",
@@ -9006,7 +9016,7 @@
           "bib": "115",
           "studio": "Sway Ballroom Dance",
           "event": 593,
-          "result": ""
+          "result": "4"
         },
         {
           "competitor1": "Mishka Teleha",
@@ -9014,7 +9024,7 @@
           "bib": "121",
           "studio": "La Vida Dance",
           "event": 593,
-          "result": ""
+          "result": "3"
         }
       ]
     },
@@ -11835,23 +11845,6 @@
       ]
     },
     {
-      "key": "05__112920261000",
-      "heat_number": "",
-      "session": "05",
-      "time": "2026-11-29T13:00:00",
-      "round": "Final",
-      "entries": [
-        {
-          "competitor1": "Lindy Moore",
-          "competitor2": "Alex Zagrean",
-          "bib": "154",
-          "studio": "Nova Dance",
-          "event": 809,
-          "result": ""
-        }
-      ]
-    },
-    {
       "key": "05_334_112920261000",
       "heat_number": "334",
       "session": "05",
@@ -11863,7 +11856,7 @@
           "competitor2": "Dennis Sy",
           "bib": "110",
           "studio": "Dennis Sy",
-          "event": 810,
+          "event": 809,
           "result": ""
         },
         {
@@ -11871,7 +11864,7 @@
           "competitor2": "Marcus Johnson",
           "bib": "107",
           "studio": "Mojo Ballroom",
-          "event": 811,
+          "event": 810,
           "result": ""
         },
         {
@@ -11879,7 +11872,7 @@
           "competitor2": "Windy Yu",
           "bib": "150",
           "studio": "Roma Dance LA",
-          "event": 812,
+          "event": 811,
           "result": ""
         },
         {
@@ -11887,7 +11880,7 @@
           "competitor2": "Andrey Tarasov",
           "bib": "139",
           "studio": "Andrey Tarasov",
-          "event": 812,
+          "event": 811,
           "result": ""
         },
         {
@@ -11895,7 +11888,7 @@
           "competitor2": "Ievgen Tkachenko",
           "bib": "102",
           "studio": "Infinite",
-          "event": 813,
+          "event": 812,
           "result": ""
         }
       ]
@@ -11912,7 +11905,7 @@
           "competitor2": "Dennis Sy",
           "bib": "110",
           "studio": "Dennis Sy",
-          "event": 814,
+          "event": 813,
           "result": ""
         },
         {
@@ -11920,7 +11913,7 @@
           "competitor2": "Marcus Johnson",
           "bib": "107",
           "studio": "Mojo Ballroom",
-          "event": 815,
+          "event": 814,
           "result": ""
         },
         {
@@ -11928,7 +11921,7 @@
           "competitor2": "Windy Yu",
           "bib": "150",
           "studio": "Roma Dance LA",
-          "event": 816,
+          "event": 815,
           "result": ""
         },
         {
@@ -11936,15 +11929,7 @@
           "competitor2": "Andrey Tarasov",
           "bib": "139",
           "studio": "Andrey Tarasov",
-          "event": 816,
-          "result": ""
-        },
-        {
-          "competitor1": "Judy Pedersen",
-          "competitor2": "Ievgen Tkachenko",
-          "bib": "102",
-          "studio": "Infinite",
-          "event": 817,
+          "event": 815,
           "result": ""
         }
       ]
@@ -11961,7 +11946,7 @@
           "competitor2": "Dennis Sy",
           "bib": "110",
           "studio": "Dennis Sy",
-          "event": 818,
+          "event": 816,
           "result": ""
         },
         {
@@ -11969,7 +11954,7 @@
           "competitor2": "Elenita Pascua",
           "bib": "124",
           "studio": "Leo Chiriboga",
-          "event": 819,
+          "event": 817,
           "result": ""
         },
         {
@@ -11977,6 +11962,39 @@
           "competitor2": "Marcus Johnson",
           "bib": "107",
           "studio": "Mojo Ballroom",
+          "event": 818,
+          "result": ""
+        },
+        {
+          "competitor1": "Roman Italyankin",
+          "competitor2": "Windy Yu",
+          "bib": "150",
+          "studio": "Roma Dance LA",
+          "event": 819,
+          "result": ""
+        },
+        {
+          "competitor1": "Pure Panambo",
+          "competitor2": "Andrey Tarasov",
+          "bib": "139",
+          "studio": "Andrey Tarasov",
+          "event": 819,
+          "result": ""
+        }
+      ]
+    },
+    {
+      "key": "05_337_112920261040",
+      "heat_number": "337",
+      "session": "05",
+      "time": "2026-11-29T13:04:03",
+      "round": "Final",
+      "entries": [
+        {
+          "competitor1": "Bella Bautista",
+          "competitor2": "Dennis Sy",
+          "bib": "110",
+          "studio": "Dennis Sy",
           "event": 820,
           "result": ""
         },
@@ -12007,10 +12025,10 @@
       ]
     },
     {
-      "key": "05_337_112920261040",
-      "heat_number": "337",
+      "key": "05_338_112920261052",
+      "heat_number": "338",
       "session": "05",
-      "time": "2026-11-29T13:04:03",
+      "time": "2026-11-29T13:05:24",
       "round": "Final",
       "entries": [
         {
@@ -12048,34 +12066,34 @@
       ]
     },
     {
-      "key": "05_338_112920261052",
-      "heat_number": "338",
+      "key": "05_339_112920261064",
+      "heat_number": "339",
       "session": "05",
-      "time": "2026-11-29T13:05:24",
+      "time": "2026-11-29T13:06:45",
       "round": "Final",
       "entries": [
         {
-          "competitor1": "Bella Bautista",
-          "competitor2": "Dennis Sy",
-          "bib": "110",
-          "studio": "Dennis Sy",
+          "competitor1": "Umario Diallo",
+          "competitor2": "Georgeann  Nicol",
+          "bib": "151",
+          "studio": "Invictus",
           "event": 826,
           "result": ""
         },
         {
-          "competitor1": "Roman Italyankin",
-          "competitor2": "Windy Yu",
-          "bib": "150",
-          "studio": "Roma Dance LA",
+          "competitor1": "Isabel Eslava",
+          "competitor2": "Dennis Sy",
+          "bib": "110",
+          "studio": "Dennis Sy",
           "event": 827,
           "result": ""
         },
         {
-          "competitor1": "Pure Panambo",
-          "competitor2": "Andrey Tarasov",
-          "bib": "139",
-          "studio": "Andrey Tarasov",
-          "event": 827,
+          "competitor1": "Delanie Farber",
+          "competitor2": "Marcus Johnson",
+          "bib": "107",
+          "studio": "Mojo Ballroom",
+          "event": 828,
           "result": ""
         },
         {
@@ -12083,16 +12101,16 @@
           "competitor2": "Ievgen Tkachenko",
           "bib": "102",
           "studio": "Infinite",
-          "event": 828,
+          "event": 826,
           "result": ""
         }
       ]
     },
     {
-      "key": "05_339_112920261064",
-      "heat_number": "339",
+      "key": "05_340_112920261080",
+      "heat_number": "340",
       "session": "05",
-      "time": "2026-11-29T13:06:45",
+      "time": "2026-11-29T13:08:06",
       "round": "Final",
       "entries": [
         {
@@ -12130,47 +12148,6 @@
       ]
     },
     {
-      "key": "05_340_112920261080",
-      "heat_number": "340",
-      "session": "05",
-      "time": "2026-11-29T13:08:06",
-      "round": "Final",
-      "entries": [
-        {
-          "competitor1": "Umario Diallo",
-          "competitor2": "Georgeann  Nicol",
-          "bib": "151",
-          "studio": "Invictus",
-          "event": 832,
-          "result": ""
-        },
-        {
-          "competitor1": "Isabel Eslava",
-          "competitor2": "Dennis Sy",
-          "bib": "110",
-          "studio": "Dennis Sy",
-          "event": 833,
-          "result": ""
-        },
-        {
-          "competitor1": "Delanie Farber",
-          "competitor2": "Marcus Johnson",
-          "bib": "107",
-          "studio": "Mojo Ballroom",
-          "event": 834,
-          "result": ""
-        },
-        {
-          "competitor1": "Judy Pedersen",
-          "competitor2": "Ievgen Tkachenko",
-          "bib": "102",
-          "studio": "Infinite",
-          "event": 832,
-          "result": ""
-        }
-      ]
-    },
-    {
       "key": "05_341_112920261092",
       "heat_number": "341",
       "session": "05",
@@ -12182,9 +12159,50 @@
           "competitor2": "Elenita Pascua",
           "bib": "124",
           "studio": "Leo Chiriboga",
+          "event": 832,
+          "result": ""
+        },
+        {
+          "competitor1": "Umario Diallo",
+          "competitor2": "Georgeann  Nicol",
+          "bib": "151",
+          "studio": "Invictus",
+          "event": 833,
+          "result": ""
+        },
+        {
+          "competitor1": "Isabel Eslava",
+          "competitor2": "Dennis Sy",
+          "bib": "110",
+          "studio": "Dennis Sy",
+          "event": 834,
+          "result": ""
+        },
+        {
+          "competitor1": "Delanie Farber",
+          "competitor2": "Marcus Johnson",
+          "bib": "107",
+          "studio": "Mojo Ballroom",
           "event": 835,
           "result": ""
         },
+        {
+          "competitor1": "Judy Pedersen",
+          "competitor2": "Ievgen Tkachenko",
+          "bib": "102",
+          "studio": "Infinite",
+          "event": 833,
+          "result": ""
+        }
+      ]
+    },
+    {
+      "key": "05_342_112920261104",
+      "heat_number": "342",
+      "session": "05",
+      "time": "2026-11-29T13:10:48",
+      "round": "Final",
+      "entries": [
         {
           "competitor1": "Umario Diallo",
           "competitor2": "Georgeann  Nicol",
@@ -12202,52 +12220,11 @@
           "result": ""
         },
         {
-          "competitor1": "Delanie Farber",
-          "competitor2": "Marcus Johnson",
-          "bib": "107",
-          "studio": "Mojo Ballroom",
-          "event": 838,
-          "result": ""
-        },
-        {
           "competitor1": "Judy Pedersen",
           "competitor2": "Ievgen Tkachenko",
           "bib": "102",
           "studio": "Infinite",
           "event": 836,
-          "result": ""
-        }
-      ]
-    },
-    {
-      "key": "05_342_112920261104",
-      "heat_number": "342",
-      "session": "05",
-      "time": "2026-11-29T13:10:48",
-      "round": "Final",
-      "entries": [
-        {
-          "competitor1": "Umario Diallo",
-          "competitor2": "Georgeann  Nicol",
-          "bib": "151",
-          "studio": "Invictus",
-          "event": 839,
-          "result": ""
-        },
-        {
-          "competitor1": "Isabel Eslava",
-          "competitor2": "Dennis Sy",
-          "bib": "110",
-          "studio": "Dennis Sy",
-          "event": 840,
-          "result": ""
-        },
-        {
-          "competitor1": "Judy Pedersen",
-          "competitor2": "Ievgen Tkachenko",
-          "bib": "102",
-          "studio": "Infinite",
-          "event": 839,
           "result": ""
         }
       ]
@@ -12264,7 +12241,7 @@
           "competitor2": "Dennis Sy",
           "bib": "110",
           "studio": "Dennis Sy",
-          "event": 841,
+          "event": 838,
           "result": ""
         },
         {
@@ -12272,7 +12249,7 @@
           "competitor2": "Ievgen Tkachenko",
           "bib": "102",
           "studio": "Infinite",
-          "event": 842,
+          "event": 839,
           "result": ""
         }
       ]
@@ -12282,6 +12259,39 @@
       "heat_number": "344",
       "session": "05",
       "time": "2026-11-29T13:13:30",
+      "round": "Final",
+      "entries": [
+        {
+          "competitor1": "Delanie Farber",
+          "competitor2": "Marcus Johnson",
+          "bib": "107",
+          "studio": "Mojo Ballroom",
+          "event": 840,
+          "result": ""
+        },
+        {
+          "competitor1": "Sabrina Manzi",
+          "competitor2": "Veronika Qutner",
+          "bib": "145",
+          "studio": "RS Dance",
+          "event": 841,
+          "result": ""
+        },
+        {
+          "competitor1": "Lindy Moore",
+          "competitor2": "Alex Zagrean",
+          "bib": "154",
+          "studio": "Nova Dance",
+          "event": 842,
+          "result": ""
+        }
+      ]
+    },
+    {
+      "key": "05_345_112920261145",
+      "heat_number": "345",
+      "session": "05",
+      "time": "2026-11-29T13:14:51",
       "round": "Final",
       "entries": [
         {
@@ -12299,29 +12309,20 @@
           "studio": "RS Dance",
           "event": 844,
           "result": ""
-        }
-      ]
-    },
-    {
-      "key": "05_345_112920261145",
-      "heat_number": "345",
-      "session": "05",
-      "time": "2026-11-29T13:14:51",
-      "round": "Final",
-      "entries": [
+        },
         {
-          "competitor1": "Delanie Farber",
-          "competitor2": "Marcus Johnson",
-          "bib": "107",
-          "studio": "Mojo Ballroom",
+          "competitor1": "Lindy Moore",
+          "competitor2": "Alex Zagrean",
+          "bib": "154",
+          "studio": "Nova Dance",
           "event": 845,
           "result": ""
         },
         {
-          "competitor1": "Sabrina Manzi",
-          "competitor2": "Veronika Qutner",
-          "bib": "145",
-          "studio": "RS Dance",
+          "competitor1": "Judy Pedersen",
+          "competitor2": "Ievgen Tkachenko",
+          "bib": "102",
+          "studio": "Infinite",
           "event": 846,
           "result": ""
         }
@@ -12349,6 +12350,22 @@
           "studio": "RS Dance",
           "event": 848,
           "result": ""
+        },
+        {
+          "competitor1": "Lindy Moore",
+          "competitor2": "Alex Zagrean",
+          "bib": "154",
+          "studio": "Nova Dance",
+          "event": 849,
+          "result": ""
+        },
+        {
+          "competitor1": "Judy Pedersen",
+          "competitor2": "Ievgen Tkachenko",
+          "bib": "102",
+          "studio": "Infinite",
+          "event": 850,
+          "result": ""
         }
       ]
     },
@@ -12364,7 +12381,7 @@
           "competitor2": "Dennis Sy",
           "bib": "110",
           "studio": "Dennis Sy",
-          "event": 849,
+          "event": 851,
           "result": ""
         },
         {
@@ -12372,7 +12389,7 @@
           "competitor2": "Marcus Johnson",
           "bib": "107",
           "studio": "Mojo Ballroom",
-          "event": 850,
+          "event": 852,
           "result": ""
         },
         {
@@ -12380,7 +12397,7 @@
           "competitor2": "Veronika Qutner",
           "bib": "145",
           "studio": "RS Dance",
-          "event": 851,
+          "event": 853,
           "result": ""
         }
       ]
@@ -12397,7 +12414,7 @@
           "competitor2": "Georgeann  Nicol",
           "bib": "151",
           "studio": "Invictus",
-          "event": 852,
+          "event": 854,
           "result": ""
         },
         {
@@ -12405,7 +12422,7 @@
           "competitor2": "Dennis Sy",
           "bib": "110",
           "studio": "Dennis Sy",
-          "event": 853,
+          "event": 855,
           "result": ""
         },
         {
@@ -12413,7 +12430,7 @@
           "competitor2": "Marcus Johnson",
           "bib": "107",
           "studio": "Mojo Ballroom",
-          "event": 854,
+          "event": 856,
           "result": ""
         },
         {
@@ -12421,7 +12438,7 @@
           "competitor2": "Veronika Qutner",
           "bib": "145",
           "studio": "RS Dance",
-          "event": 855,
+          "event": 857,
           "result": ""
         }
       ]
@@ -12438,7 +12455,7 @@
           "competitor2": "Dennis Sy",
           "bib": "110",
           "studio": "Dennis Sy",
-          "event": 856,
+          "event": 858,
           "result": ""
         },
         {
@@ -12446,7 +12463,7 @@
           "competitor2": "Marcus Johnson",
           "bib": "107",
           "studio": "Mojo Ballroom",
-          "event": 857,
+          "event": 859,
           "result": ""
         },
         {
@@ -12454,7 +12471,7 @@
           "competitor2": "Windy Yu",
           "bib": "150",
           "studio": "Roma Dance LA",
-          "event": 858,
+          "event": 860,
           "result": ""
         },
         {
@@ -12462,7 +12479,7 @@
           "competitor2": "Veronika Qutner",
           "bib": "145",
           "studio": "RS Dance",
-          "event": 859,
+          "event": 861,
           "result": ""
         },
         {
@@ -12470,7 +12487,7 @@
           "competitor2": "Alex Zagrean",
           "bib": "154",
           "studio": "Nova Dance",
-          "event": 856,
+          "event": 858,
           "result": ""
         },
         {
@@ -12478,7 +12495,7 @@
           "competitor2": "Andrey Tarasov",
           "bib": "139",
           "studio": "Andrey Tarasov",
-          "event": 858,
+          "event": 860,
           "result": ""
         }
       ]
@@ -12495,7 +12512,7 @@
           "competitor2": "Rebecca Henzie",
           "bib": "301",
           "studio": "Team 106-Henzie",
-          "event": 860,
+          "event": 862,
           "result": ""
         }
       ]
@@ -12512,7 +12529,7 @@
           "competitor2": "Windy Yu",
           "bib": "150",
           "studio": "Roma Dance LA",
-          "event": 861,
+          "event": 863,
           "result": ""
         },
         {
@@ -12520,7 +12537,7 @@
           "competitor2": "Andrey Tarasov",
           "bib": "139",
           "studio": "Andrey Tarasov",
-          "event": 861,
+          "event": 863,
           "result": ""
         },
         {
@@ -12528,7 +12545,7 @@
           "competitor2": "Ievgen Tkachenko",
           "bib": "102",
           "studio": "Infinite",
-          "event": 861,
+          "event": 863,
           "result": ""
         }
       ]
@@ -12545,7 +12562,7 @@
           "competitor2": "Georgeann  Nicol",
           "bib": "151",
           "studio": "Invictus",
-          "event": 862,
+          "event": 864,
           "result": ""
         },
         {
@@ -12553,7 +12570,7 @@
           "competitor2": "Dennis Sy",
           "bib": "110",
           "studio": "Dennis Sy",
-          "event": 863,
+          "event": 865,
           "result": ""
         },
         {
@@ -12561,7 +12578,7 @@
           "competitor2": "Ievgen Tkachenko",
           "bib": "102",
           "studio": "Infinite",
-          "event": 862,
+          "event": 864,
           "result": ""
         }
       ]
@@ -12886,6 +12903,8 @@
     "Russ Bartlett": "Arete Dance Center",
     "Larry Donahue": "Galaxy",
     "Alisa Radiush": "Galaxy",
+    "Igor Colac": "South Bay Dance Center",
+    "Roxane Milotti": "South Bay Dance Center",
     "David Nyemchek jr": "Nyemchek/Nyemchek",
     "Viktoriya Nyemchek": "Nyemchek/Nyemchek",
     "Boris Basin": "FADS Diamond Bar-Boris Basin",
@@ -12898,8 +12917,6 @@
     "Natalia Malkova": "FADS Diamond Bar",
     "Elena Nesterova": "Infinite",
     "Ievgen Tkachenko": "Infinite",
-    "Igor Colac": "South Bay Dance Center",
-    "Roxane Milotti": "South Bay Dance Center",
     "Oleksandra Fedorova": "Ihnatov-Fedorova",
     "Oleksii Ihnatov": "Ihnatov-Fedorova",
     "Mishka Teleha": "La Vida Dance",
@@ -12923,8 +12940,6 @@
     "Stefan Badea": "Stefan Badea",
     "Deborah Holmes": "Stefan Badea",
     "Yohsuke Fukami": "Kristina Kudelko",
-    "Lindy Moore": "Nova Dance",
-    "Alex Zagrean": "Nova Dance",
     "Bella Bautista": "Dennis Sy",
     "Dennis Sy": "Dennis Sy",
     "Delanie Farber": "Mojo Ballroom",
@@ -12939,6 +12954,8 @@
     "Isabel Eslava": "Dennis Sy",
     "Sabrina Manzi": "RS Dance",
     "Veronika Qutner": "RS Dance",
+    "Lindy Moore": "Nova Dance",
+    "Alex Zagrean": "Nova Dance",
     "Chris Henzie": "Team 106-Henzie",
     "Rebecca Henzie": "Team 106-Henzie"
   },
@@ -14787,6 +14804,16 @@
       "03_251_112820269105",
       "03_253_112820269173"
     ],
+    "Igor Colac": [
+      "03_5_112820267501",
+      "03_9_112820269214",
+      "03_9_112820269552"
+    ],
+    "Roxane Milotti": [
+      "03_5_112820267501",
+      "03_9_112820269214",
+      "03_9_112820269552"
+    ],
     "David Nyemchek jr": [
       "03_5_112820267501",
       "03_7_112820268555"
@@ -14825,8 +14852,6 @@
     "Ievgen Tkachenko": [
       "03_8_112820269402",
       "05_334_112920261000",
-      "05_335_112920261012",
-      "05_336_112920261024",
       "05_337_112920261040",
       "05_338_112920261052",
       "05_339_112920261064",
@@ -14834,16 +14859,10 @@
       "05_341_112920261092",
       "05_342_112920261104",
       "05_343_112920261120",
+      "05_345_112920261145",
+      "05_346_112920261161",
       "05_351_112920261474",
       "05_352_112920261531"
-    ],
-    "Igor Colac": [
-      "03_9_112820269214",
-      "03_9_112820269552"
-    ],
-    "Roxane Milotti": [
-      "03_9_112820269214",
-      "03_9_112820269552"
     ],
     "Oleksandra Fedorova": [
       "03_9_112820269214",
@@ -15155,14 +15174,6 @@
       "04_331_112920261140",
       "04_333_112920261149"
     ],
-    "Lindy Moore": [
-      "05__112920261000",
-      "05_349_112920261370"
-    ],
-    "Alex Zagrean": [
-      "05__112920261000",
-      "05_349_112920261370"
-    ],
     "Bella Bautista": [
       "05_334_112920261000",
       "05_335_112920261012",
@@ -15254,8 +15265,6 @@
     ],
     "Judy Pedersen": [
       "05_334_112920261000",
-      "05_335_112920261012",
-      "05_336_112920261024",
       "05_337_112920261040",
       "05_338_112920261052",
       "05_339_112920261064",
@@ -15263,6 +15272,8 @@
       "05_341_112920261092",
       "05_342_112920261104",
       "05_343_112920261120",
+      "05_345_112920261145",
+      "05_346_112920261161",
       "05_351_112920261474",
       "05_352_112920261531"
     ],
@@ -15305,6 +15316,18 @@
       "05_346_112920261161",
       "05_347_112920261273",
       "05_348_112920261313",
+      "05_349_112920261370"
+    ],
+    "Lindy Moore": [
+      "05_344_112920261133",
+      "05_345_112920261145",
+      "05_346_112920261161",
+      "05_349_112920261370"
+    ],
+    "Alex Zagrean": [
+      "05_344_112920261133",
+      "05_345_112920261145",
+      "05_346_112920261161",
       "05_349_112920261370"
     ],
     "Chris Henzie": [
@@ -15918,7 +15941,7 @@
       },
       {
         "opponent_couple": "Igor Colac & Roxane Milotti",
-        "count": 2,
+        "count": 3,
         "my_bib": "114",
         "their_bib": "152"
       }
@@ -16845,7 +16868,45 @@
         "their_bib": "101"
       }
     ],
+    "Igor Colac": [
+      {
+        "opponent_couple": "Nicolas Gastelum & Hanna Pierce",
+        "count": 3,
+        "my_bib": "152",
+        "their_bib": "114"
+      },
+      {
+        "opponent_couple": "Egor Bezukladnikov & Irene Lee",
+        "count": 2,
+        "my_bib": "152",
+        "their_bib": "132"
+      },
+      {
+        "opponent_couple": "Oleksandra Fedorova & Oleksii Ihnatov",
+        "count": 2,
+        "my_bib": "152",
+        "their_bib": "101"
+      },
+      {
+        "opponent_couple": "Annika Johnson & Cole Ornelas",
+        "count": 2,
+        "my_bib": "152",
+        "their_bib": "123"
+      },
+      {
+        "opponent_couple": "Kristina Kuvshynov & Yuriy Kuvshynov",
+        "count": 2,
+        "my_bib": "152",
+        "their_bib": "109"
+      }
+    ],
     "David Nyemchek jr": [
+      {
+        "opponent_couple": "Igor Colac & Roxane Milotti",
+        "count": 1,
+        "my_bib": "147",
+        "their_bib": "152"
+      },
       {
         "opponent_couple": "Nicolas Gastelum & Hanna Pierce",
         "count": 1,
@@ -16869,12 +16930,6 @@
         "count": 1,
         "my_bib": "147",
         "their_bib": "133"
-      },
-      {
-        "opponent_couple": "Annika Johnson & Cole Ornelas",
-        "count": 1,
-        "my_bib": "147",
-        "their_bib": "123"
       }
     ],
     "Boris Basin": [
@@ -16993,38 +17048,6 @@
         "count": 1,
         "my_bib": "102",
         "their_bib": "116"
-      }
-    ],
-    "Igor Colac": [
-      {
-        "opponent_couple": "Egor Bezukladnikov & Irene Lee",
-        "count": 2,
-        "my_bib": "152",
-        "their_bib": "132"
-      },
-      {
-        "opponent_couple": "Oleksandra Fedorova & Oleksii Ihnatov",
-        "count": 2,
-        "my_bib": "152",
-        "their_bib": "101"
-      },
-      {
-        "opponent_couple": "Nicolas Gastelum & Hanna Pierce",
-        "count": 2,
-        "my_bib": "152",
-        "their_bib": "114"
-      },
-      {
-        "opponent_couple": "Annika Johnson & Cole Ornelas",
-        "count": 2,
-        "my_bib": "152",
-        "their_bib": "123"
-      },
-      {
-        "opponent_couple": "Kristina Kuvshynov & Yuriy Kuvshynov",
-        "count": 2,
-        "my_bib": "152",
-        "their_bib": "109"
       }
     ],
     "Oleksandra Fedorova": [
@@ -17496,7 +17519,7 @@
       },
       {
         "opponent_couple": "Judy Pedersen & Ievgen Tkachenko",
-        "count": 5,
+        "count": 3,
         "my_bib": "110",
         "their_bib": "102"
       },
@@ -17553,16 +17576,16 @@
         "their_bib": "110"
       },
       {
-        "opponent_couple": "Judy Pedersen & Ievgen Tkachenko",
-        "count": 6,
-        "my_bib": "150",
-        "their_bib": "102"
-      },
-      {
         "opponent_couple": "Delanie Farber & Marcus Johnson",
         "count": 4,
         "my_bib": "150",
         "their_bib": "107"
+      },
+      {
+        "opponent_couple": "Judy Pedersen & Ievgen Tkachenko",
+        "count": 4,
+        "my_bib": "150",
+        "their_bib": "102"
       },
       {
         "opponent_couple": "Leonardo Chiriboga & Elenita Pascua",
@@ -17585,16 +17608,16 @@
         "their_bib": "110"
       },
       {
-        "opponent_couple": "Judy Pedersen & Ievgen Tkachenko",
-        "count": 6,
-        "my_bib": "139",
-        "their_bib": "102"
-      },
-      {
         "opponent_couple": "Delanie Farber & Marcus Johnson",
         "count": 4,
         "my_bib": "139",
         "their_bib": "107"
+      },
+      {
+        "opponent_couple": "Judy Pedersen & Ievgen Tkachenko",
+        "count": 4,
+        "my_bib": "139",
+        "their_bib": "102"
       },
       {
         "opponent_couple": "Leonardo Chiriboga & Elenita Pascua",
@@ -17611,28 +17634,28 @@
         "their_bib": "107"
       },
       {
-        "opponent_couple": "Roman Italyankin & Windy Yu",
-        "count": 6,
-        "my_bib": "102",
-        "their_bib": "150"
-      },
-      {
-        "opponent_couple": "Pure Panambo & Andrey Tarasov",
-        "count": 6,
-        "my_bib": "102",
-        "their_bib": "139"
-      },
-      {
         "opponent_couple": "Isabel Eslava & Dennis Sy",
         "count": 6,
         "my_bib": "102",
         "their_bib": "110"
       },
       {
-        "opponent_couple": "Bella Bautista & Dennis Sy",
+        "opponent_couple": "Umario Diallo & Georgeann  Nicol",
         "count": 5,
         "my_bib": "102",
-        "their_bib": "110"
+        "their_bib": "151"
+      },
+      {
+        "opponent_couple": "Roman Italyankin & Windy Yu",
+        "count": 4,
+        "my_bib": "102",
+        "their_bib": "150"
+      },
+      {
+        "opponent_couple": "Pure Panambo & Andrey Tarasov",
+        "count": 4,
+        "my_bib": "102",
+        "their_bib": "139"
       }
     ],
     "Umario Diallo": [
@@ -17707,6 +17730,18 @@
         "their_bib": "107"
       },
       {
+        "opponent_couple": "Lindy Moore & Alex Zagrean",
+        "count": 4,
+        "my_bib": "145",
+        "their_bib": "154"
+      },
+      {
+        "opponent_couple": "Judy Pedersen & Ievgen Tkachenko",
+        "count": 2,
+        "my_bib": "145",
+        "their_bib": "102"
+      },
+      {
         "opponent_couple": "Bella Bautista & Dennis Sy",
         "count": 2,
         "my_bib": "145",
@@ -17717,21 +17752,27 @@
         "count": 1,
         "my_bib": "145",
         "their_bib": "151"
-      },
-      {
-        "opponent_couple": "Isabel Eslava & Dennis Sy",
-        "count": 1,
-        "my_bib": "145",
-        "their_bib": "110"
-      },
-      {
-        "opponent_couple": "Roman Italyankin & Windy Yu",
-        "count": 1,
-        "my_bib": "145",
-        "their_bib": "150"
       }
     ],
     "Lindy Moore": [
+      {
+        "opponent_couple": "Delanie Farber & Marcus Johnson",
+        "count": 4,
+        "my_bib": "154",
+        "their_bib": "107"
+      },
+      {
+        "opponent_couple": "Sabrina Manzi & Veronika Qutner",
+        "count": 4,
+        "my_bib": "154",
+        "their_bib": "145"
+      },
+      {
+        "opponent_couple": "Judy Pedersen & Ievgen Tkachenko",
+        "count": 2,
+        "my_bib": "154",
+        "their_bib": "102"
+      },
       {
         "opponent_couple": "Bella Bautista & Dennis Sy",
         "count": 1,
@@ -17739,28 +17780,10 @@
         "their_bib": "110"
       },
       {
-        "opponent_couple": "Delanie Farber & Marcus Johnson",
-        "count": 1,
-        "my_bib": "154",
-        "their_bib": "107"
-      },
-      {
         "opponent_couple": "Roman Italyankin & Windy Yu",
         "count": 1,
         "my_bib": "154",
         "their_bib": "150"
-      },
-      {
-        "opponent_couple": "Sabrina Manzi & Veronika Qutner",
-        "count": 1,
-        "my_bib": "154",
-        "their_bib": "145"
-      },
-      {
-        "opponent_couple": "Pure Panambo & Andrey Tarasov",
-        "count": 1,
-        "my_bib": "154",
-        "their_bib": "139"
       }
     ]
   }
