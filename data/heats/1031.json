@@ -627,11 +627,15 @@
     "AC-B Intermediate Bronze Amer. Viennese Waltz",
     "L-C Pre Bronze Amer. Waltz",
     "AC-C Intermediate Bronze Amer. Waltz",
+    "G-C Open Full Bronze Amer. Waltz",
     "L-C Pre Bronze Amer. Tango",
     "AC-C Intermediate Bronze Amer. Tango",
+    "G-C Open Full Bronze Amer. Tango",
     "L-C Pre Bronze Amer. Foxtrot",
     "AC-C Intermediate Bronze Amer. Foxtrot",
+    "G-C Open Full Bronze Amer. Foxtrot",
     "AC-C Intermediate Bronze Amer. Viennese Waltz",
+    "G-C Open Full Bronze Amer. Viennese Waltz",
     "L-C Intermediate Bronze Amer. Waltz",
     "L-C Intermediate Bronze Amer. Tango",
     "L-C Intermediate Bronze Amer. Foxtrot",
@@ -654,14 +658,10 @@
     "G-A Full Bronze Amer. Foxtrot",
     "L-C Open Intermediate Bronze Amer. Foxtrot",
     "L-S1 Intermediate Bronze Amer. Foxtrot",
-    "G-C Open Full Bronze Amer. Foxtrot",
     "G-A Full Bronze Amer. Viennese Waltz",
     "L-C Open Intermediate Bronze Amer. Viennese Waltz",
-    "G-C Open Full Bronze Amer. Viennese Waltz",
     "L-C Full Bronze Amer. Waltz",
-    "G-C Open Full Bronze Amer. Waltz",
     "L-C Full Bronze Amer. Tango",
-    "G-C Open Full Bronze Amer. Tango",
     "L-C Full Bronze Amer. Foxtrot",
     "AC-C Open Intermediate Bronze Amer. Waltz",
     "G-S1 Open Full Bronze Amer. Waltz /P",
@@ -9241,6 +9241,14 @@
           "studio": "The Art Of Ballroom",
           "event": 611,
           "result": ""
+        },
+        {
+          "competitor1": "Michael O’Bryan",
+          "competitor2": "Anna Shahbazyan",
+          "bib": "329",
+          "studio": "Anna Shahbazyan",
+          "event": 612,
+          "result": ""
         }
       ]
     },
@@ -9256,7 +9264,7 @@
           "competitor2": "Oleg Teleha",
           "bib": "121",
           "studio": "La Vida Dance",
-          "event": 612,
+          "event": 613,
           "result": ""
         },
         {
@@ -9264,7 +9272,15 @@
           "competitor2": "Rob Carnahan",
           "bib": "303",
           "studio": "The Art Of Ballroom",
-          "event": 613,
+          "event": 614,
+          "result": ""
+        },
+        {
+          "competitor1": "Michael O’Bryan",
+          "competitor2": "Anna Shahbazyan",
+          "bib": "329",
+          "studio": "Anna Shahbazyan",
+          "event": 615,
           "result": ""
         }
       ]
@@ -9281,7 +9297,7 @@
           "competitor2": "Oleg Teleha",
           "bib": "121",
           "studio": "La Vida Dance",
-          "event": 614,
+          "event": 616,
           "result": ""
         },
         {
@@ -9289,7 +9305,15 @@
           "competitor2": "Rob Carnahan",
           "bib": "303",
           "studio": "The Art Of Ballroom",
-          "event": 615,
+          "event": 617,
+          "result": ""
+        },
+        {
+          "competitor1": "Michael O’Bryan",
+          "competitor2": "Anna Shahbazyan",
+          "bib": "329",
+          "studio": "Anna Shahbazyan",
+          "event": 618,
           "result": ""
         }
       ]
@@ -9306,7 +9330,15 @@
           "competitor2": "Rob Carnahan",
           "bib": "303",
           "studio": "The Art Of Ballroom",
-          "event": 616,
+          "event": 619,
+          "result": ""
+        },
+        {
+          "competitor1": "Michael O’Bryan",
+          "competitor2": "Anna Shahbazyan",
+          "bib": "329",
+          "studio": "Anna Shahbazyan",
+          "event": 620,
           "result": ""
         }
       ]
@@ -9323,7 +9355,7 @@
           "competitor2": "Oleg Teleha",
           "bib": "121",
           "studio": "La Vida Dance",
-          "event": 617,
+          "event": 621,
           "result": ""
         },
         {
@@ -9331,7 +9363,7 @@
           "competitor2": "Tekierius Green",
           "bib": "108",
           "studio": "The Art Of Ballroom",
-          "event": 617,
+          "event": 621,
           "result": ""
         },
         {
@@ -9339,7 +9371,7 @@
           "competitor2": "Evgeny Malko",
           "bib": "129",
           "studio": "The Ballroom Of Sacremento",
-          "event": 617,
+          "event": 621,
           "result": ""
         }
       ]
@@ -9356,7 +9388,7 @@
           "competitor2": "Oleg Teleha",
           "bib": "121",
           "studio": "La Vida Dance",
-          "event": 618,
+          "event": 622,
           "result": ""
         },
         {
@@ -9364,7 +9396,7 @@
           "competitor2": "Tekierius Green",
           "bib": "108",
           "studio": "The Art Of Ballroom",
-          "event": 618,
+          "event": 622,
           "result": ""
         },
         {
@@ -9372,7 +9404,7 @@
           "competitor2": "Evgeny Malko",
           "bib": "129",
           "studio": "The Ballroom Of Sacremento",
-          "event": 618,
+          "event": 622,
           "result": ""
         }
       ]
@@ -9389,7 +9421,7 @@
           "competitor2": "Oleg Teleha",
           "bib": "121",
           "studio": "La Vida Dance",
-          "event": 619,
+          "event": 623,
           "result": ""
         },
         {
@@ -9397,7 +9429,7 @@
           "competitor2": "Evgeny Malko",
           "bib": "129",
           "studio": "The Ballroom Of Sacremento",
-          "event": 619,
+          "event": 623,
           "result": ""
         }
       ]
@@ -9414,7 +9446,7 @@
           "competitor2": "Rob Carnahan",
           "bib": "303",
           "studio": "The Art Of Ballroom",
-          "event": 620,
+          "event": 624,
           "result": ""
         },
         {
@@ -9422,7 +9454,7 @@
           "competitor2": "Dominic Seigler",
           "bib": "115",
           "studio": "Sway Ballroom Dance",
-          "event": 621,
+          "event": 625,
           "result": ""
         },
         {
@@ -9430,7 +9462,7 @@
           "competitor2": "Anna Shahbazyan",
           "bib": "329",
           "studio": "Anna Shahbazyan",
-          "event": 622,
+          "event": 626,
           "result": ""
         },
         {
@@ -9438,7 +9470,7 @@
           "competitor2": "Oleg Teleha",
           "bib": "121",
           "studio": "La Vida Dance",
-          "event": 621,
+          "event": 625,
           "result": ""
         }
       ]
@@ -9455,7 +9487,7 @@
           "competitor2": "Rob Carnahan",
           "bib": "303",
           "studio": "The Art Of Ballroom",
-          "event": 623,
+          "event": 627,
           "result": ""
         },
         {
@@ -9463,7 +9495,7 @@
           "competitor2": "Dominic Seigler",
           "bib": "115",
           "studio": "Sway Ballroom Dance",
-          "event": 624,
+          "event": 628,
           "result": ""
         },
         {
@@ -9471,7 +9503,7 @@
           "competitor2": "Anna Shahbazyan",
           "bib": "329",
           "studio": "Anna Shahbazyan",
-          "event": 625,
+          "event": 629,
           "result": ""
         },
         {
@@ -9479,7 +9511,7 @@
           "competitor2": "Oleg Teleha",
           "bib": "121",
           "studio": "La Vida Dance",
-          "event": 624,
+          "event": 628,
           "result": ""
         }
       ]
@@ -9496,7 +9528,7 @@
           "competitor2": "Rob Carnahan",
           "bib": "303",
           "studio": "The Art Of Ballroom",
-          "event": 626,
+          "event": 630,
           "result": ""
         },
         {
@@ -9504,7 +9536,7 @@
           "competitor2": "Dominic Seigler",
           "bib": "115",
           "studio": "Sway Ballroom Dance",
-          "event": 627,
+          "event": 631,
           "result": ""
         },
         {
@@ -9512,7 +9544,7 @@
           "competitor2": "Anna Shahbazyan",
           "bib": "329",
           "studio": "Anna Shahbazyan",
-          "event": 628,
+          "event": 632,
           "result": ""
         },
         {
@@ -9520,7 +9552,7 @@
           "competitor2": "Oleg Teleha",
           "bib": "121",
           "studio": "La Vida Dance",
-          "event": 627,
+          "event": 631,
           "result": ""
         }
       ]
@@ -9537,7 +9569,7 @@
           "competitor2": "Rob Carnahan",
           "bib": "303",
           "studio": "The Art Of Ballroom",
-          "event": 629,
+          "event": 633,
           "result": ""
         },
         {
@@ -9545,7 +9577,7 @@
           "competitor2": "Anna Shahbazyan",
           "bib": "329",
           "studio": "Anna Shahbazyan",
-          "event": 630,
+          "event": 634,
           "result": ""
         }
       ]
@@ -9562,7 +9594,7 @@
           "competitor2": "Milo Pestana",
           "bib": "314",
           "studio": "Master Dance Club",
-          "event": 631,
+          "event": 635,
           "result": ""
         },
         {
@@ -9570,7 +9602,7 @@
           "competitor2": "Tekierius Green",
           "bib": "108",
           "studio": "The Art Of Ballroom",
-          "event": 632,
+          "event": 636,
           "result": ""
         },
         {
@@ -9578,7 +9610,7 @@
           "competitor2": "Dominic Seigler",
           "bib": "115",
           "studio": "Sway Ballroom Dance",
-          "event": 633,
+          "event": 637,
           "result": ""
         },
         {
@@ -9586,7 +9618,7 @@
           "competitor2": "Oleg Teleha",
           "bib": "121",
           "studio": "La Vida Dance",
-          "event": 633,
+          "event": 637,
           "result": ""
         }
       ]
@@ -9603,7 +9635,7 @@
           "competitor2": "Milo Pestana",
           "bib": "314",
           "studio": "Master Dance Club",
-          "event": 634,
+          "event": 638,
           "result": ""
         },
         {
@@ -9611,7 +9643,7 @@
           "competitor2": "Dominic Seigler",
           "bib": "115",
           "studio": "Sway Ballroom Dance",
-          "event": 635,
+          "event": 639,
           "result": ""
         },
         {
@@ -9619,7 +9651,7 @@
           "competitor2": "Oleg Teleha",
           "bib": "121",
           "studio": "La Vida Dance",
-          "event": 635,
+          "event": 639,
           "result": ""
         }
       ]
@@ -9629,55 +9661,6 @@
       "heat_number": "274",
       "session": "04",
       "time": "2026-11-29T09:57:00",
-      "round": "Final",
-      "entries": [
-        {
-          "competitor1": "Luisa Alvarez",
-          "competitor2": "Milo Pestana",
-          "bib": "314",
-          "studio": "Master Dance Club",
-          "event": 636,
-          "result": ""
-        },
-        {
-          "competitor1": "Nikki Carnahan",
-          "competitor2": "Tekierius Green",
-          "bib": "108",
-          "studio": "The Art Of Ballroom",
-          "event": 637,
-          "result": ""
-        },
-        {
-          "competitor1": "Vicky Le",
-          "competitor2": "Dominic Seigler",
-          "bib": "115",
-          "studio": "Sway Ballroom Dance",
-          "event": 638,
-          "result": ""
-        },
-        {
-          "competitor1": "Michael O’Bryan",
-          "competitor2": "Anna Shahbazyan",
-          "bib": "329",
-          "studio": "Anna Shahbazyan",
-          "event": 639,
-          "result": ""
-        },
-        {
-          "competitor1": "Dawn Stone",
-          "competitor2": "Oleg Teleha",
-          "bib": "121",
-          "studio": "La Vida Dance",
-          "event": 638,
-          "result": ""
-        }
-      ]
-    },
-    {
-      "key": "04_275_112920269582",
-      "heat_number": "275",
-      "session": "04",
-      "time": "2026-11-29T09:58:21",
       "round": "Final",
       "entries": [
         {
@@ -9697,11 +9680,44 @@
           "result": ""
         },
         {
-          "competitor1": "Michael O’Bryan",
-          "competitor2": "Anna Shahbazyan",
-          "bib": "329",
-          "studio": "Anna Shahbazyan",
+          "competitor1": "Vicky Le",
+          "competitor2": "Dominic Seigler",
+          "bib": "115",
+          "studio": "Sway Ballroom Dance",
           "event": 642,
+          "result": ""
+        },
+        {
+          "competitor1": "Dawn Stone",
+          "competitor2": "Oleg Teleha",
+          "bib": "121",
+          "studio": "La Vida Dance",
+          "event": 642,
+          "result": ""
+        }
+      ]
+    },
+    {
+      "key": "04_275_112920269582",
+      "heat_number": "275",
+      "session": "04",
+      "time": "2026-11-29T09:58:21",
+      "round": "Final",
+      "entries": [
+        {
+          "competitor1": "Luisa Alvarez",
+          "competitor2": "Milo Pestana",
+          "bib": "314",
+          "studio": "Master Dance Club",
+          "event": 643,
+          "result": ""
+        },
+        {
+          "competitor1": "Nikki Carnahan",
+          "competitor2": "Tekierius Green",
+          "bib": "108",
+          "studio": "The Art Of Ballroom",
+          "event": 644,
           "result": ""
         }
       ]
@@ -9718,7 +9734,7 @@
           "competitor2": "Oleg Teleha",
           "bib": "121",
           "studio": "La Vida Dance",
-          "event": 643,
+          "event": 645,
           "result": ""
         },
         {
@@ -9726,7 +9742,7 @@
           "competitor2": "Tekierius Green",
           "bib": "108",
           "studio": "The Art Of Ballroom",
-          "event": 643,
+          "event": 645,
           "result": ""
         },
         {
@@ -9734,15 +9750,7 @@
           "competitor2": "Evgeny Malko",
           "bib": "129",
           "studio": "The Ballroom Of Sacremento",
-          "event": 643,
-          "result": ""
-        },
-        {
-          "competitor1": "Michael O’Bryan",
-          "competitor2": "Anna Shahbazyan",
-          "bib": "329",
-          "studio": "Anna Shahbazyan",
-          "event": 644,
+          "event": 645,
           "result": ""
         }
       ]
@@ -9759,7 +9767,7 @@
           "competitor2": "Oleg Teleha",
           "bib": "121",
           "studio": "La Vida Dance",
-          "event": 645,
+          "event": 646,
           "result": ""
         },
         {
@@ -9767,7 +9775,7 @@
           "competitor2": "Tekierius Green",
           "bib": "108",
           "studio": "The Art Of Ballroom",
-          "event": 645,
+          "event": 646,
           "result": ""
         },
         {
@@ -9775,14 +9783,6 @@
           "competitor2": "Evgeny Malko",
           "bib": "129",
           "studio": "The Ballroom Of Sacremento",
-          "event": 645,
-          "result": ""
-        },
-        {
-          "competitor1": "Michael O’Bryan",
-          "competitor2": "Anna Shahbazyan",
-          "bib": "329",
-          "studio": "Anna Shahbazyan",
           "event": 646,
           "result": ""
         }
@@ -12921,11 +12921,11 @@
     "Oleksii Ihnatov": "Ihnatov-Fedorova",
     "Mishka Teleha": "La Vida Dance",
     "Oleg Teleha": "La Vida Dance",
+    "Michael O’Bryan": "Anna Shahbazyan",
+    "Anna Shahbazyan": "Anna Shahbazyan",
     "Kelley Maddox": "The Ballroom Of Sacremento",
     "Evgeny Malko": "The Ballroom Of Sacremento",
     "Vicky Le": "Sway Ballroom Dance",
-    "Michael O’Bryan": "Anna Shahbazyan",
-    "Anna Shahbazyan": "Anna Shahbazyan",
     "Jon Ericksen": "Edelweiss Premier Ballroom",
     "Alla Novikova": "Edelweiss Premier Ballroom",
     "John Bernal": "Bernal Dance",
@@ -14918,6 +14918,34 @@
       "04_329_112920261130",
       "04_331_112920261140"
     ],
+    "Michael O’Bryan": [
+      "04_261_112920269392",
+      "04_262_112920269404",
+      "04_263_112920269420",
+      "04_264_112920269433",
+      "04_268_112920269485",
+      "04_269_112920269501",
+      "04_270_112920269513",
+      "04_271_112920269525",
+      "04_279_112920261003",
+      "04_280_112920261005",
+      "04_281_112920261006",
+      "04_282_112920261007"
+    ],
+    "Anna Shahbazyan": [
+      "04_261_112920269392",
+      "04_262_112920269404",
+      "04_263_112920269420",
+      "04_264_112920269433",
+      "04_268_112920269485",
+      "04_269_112920269501",
+      "04_270_112920269513",
+      "04_271_112920269525",
+      "04_279_112920261003",
+      "04_280_112920261005",
+      "04_281_112920261006",
+      "04_282_112920261007"
+    ],
     "Kelley Maddox": [
       "04_265_112920269445",
       "04_266_112920269461",
@@ -14952,34 +14980,6 @@
       "04_326_112920261117",
       "04_328_112920261126",
       "04_329_112920261130"
-    ],
-    "Michael O’Bryan": [
-      "04_268_112920269485",
-      "04_269_112920269501",
-      "04_270_112920269513",
-      "04_271_112920269525",
-      "04_274_112920269570",
-      "04_275_112920269582",
-      "04_276_112920269594",
-      "04_277_112920261001",
-      "04_279_112920261003",
-      "04_280_112920261005",
-      "04_281_112920261006",
-      "04_282_112920261007"
-    ],
-    "Anna Shahbazyan": [
-      "04_268_112920269485",
-      "04_269_112920269501",
-      "04_270_112920269513",
-      "04_271_112920269525",
-      "04_274_112920269570",
-      "04_275_112920269582",
-      "04_276_112920269594",
-      "04_277_112920261001",
-      "04_279_112920261003",
-      "04_280_112920261005",
-      "04_281_112920261006",
-      "04_282_112920261007"
     ],
     "Jon Ericksen": [
       "04_291_112920261019",
@@ -17129,7 +17129,7 @@
       },
       {
         "opponent_couple": "Michael O’Bryan & Anna Shahbazyan",
-        "count": 7,
+        "count": 6,
         "my_bib": "121",
         "their_bib": "329"
       },
@@ -17146,6 +17146,32 @@
         "their_bib": "314"
       }
     ],
+    "Michael O’Bryan": [
+      {
+        "opponent_couple": "Nikki Carnahan & Rob Carnahan",
+        "count": 12,
+        "my_bib": "329",
+        "their_bib": "303"
+      },
+      {
+        "opponent_couple": "Dawn Stone & Oleg Teleha",
+        "count": 6,
+        "my_bib": "329",
+        "their_bib": "121"
+      },
+      {
+        "opponent_couple": "Danielle Blunt & Oleg Teleha",
+        "count": 3,
+        "my_bib": "329",
+        "their_bib": "121"
+      },
+      {
+        "opponent_couple": "Vicky Le & Dominic Seigler",
+        "count": 3,
+        "my_bib": "329",
+        "their_bib": "115"
+      }
+    ],
     "Kelley Maddox": [
       {
         "opponent_couple": "Danielle Blunt & Oleg Teleha",
@@ -17160,12 +17186,6 @@
         "their_bib": "108"
       },
       {
-        "opponent_couple": "Michael O’Bryan & Anna Shahbazyan",
-        "count": 2,
-        "my_bib": "129",
-        "their_bib": "329"
-      },
-      {
         "opponent_couple": "Luisa Alvarez & Milo Pestana",
         "count": 2,
         "my_bib": "129",
@@ -17176,6 +17196,12 @@
         "count": 2,
         "my_bib": "129",
         "their_bib": "115"
+      },
+      {
+        "opponent_couple": "Patty Mathis & Oleg Suvorov",
+        "count": 2,
+        "my_bib": "129",
+        "their_bib": "128"
       }
     ],
     "Vicky Le": [
@@ -17199,7 +17225,7 @@
       },
       {
         "opponent_couple": "Michael O’Bryan & Anna Shahbazyan",
-        "count": 4,
+        "count": 3,
         "my_bib": "115",
         "their_bib": "329"
       },
@@ -17208,38 +17234,6 @@
         "count": 2,
         "my_bib": "115",
         "their_bib": "108"
-      }
-    ],
-    "Michael O’Bryan": [
-      {
-        "opponent_couple": "Nikki Carnahan & Rob Carnahan",
-        "count": 8,
-        "my_bib": "329",
-        "their_bib": "303"
-      },
-      {
-        "opponent_couple": "Dawn Stone & Oleg Teleha",
-        "count": 7,
-        "my_bib": "329",
-        "their_bib": "121"
-      },
-      {
-        "opponent_couple": "Vicky Le & Dominic Seigler",
-        "count": 4,
-        "my_bib": "329",
-        "their_bib": "115"
-      },
-      {
-        "opponent_couple": "Nikki Carnahan & Tekierius Green",
-        "count": 4,
-        "my_bib": "329",
-        "their_bib": "108"
-      },
-      {
-        "opponent_couple": "Luisa Alvarez & Milo Pestana",
-        "count": 2,
-        "my_bib": "329",
-        "their_bib": "314"
       }
     ],
     "Jon Ericksen": [
