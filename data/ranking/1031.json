@@ -62,13 +62,22 @@
       "rank": 6
     },
     {
+      "competitor": "Dominic Seigler",
+      "partner": "Melinda Piekstra",
+      "elo": 1763.2,
+      "initial_elo": 1763.43,
+      "heats_processed": 12,
+      "num_opponents": 14,
+      "rank": 7
+    },
+    {
       "competitor": "Leon Fernandez",
       "partner": "Tracey Cutler",
       "elo": 1762.78,
       "initial_elo": 1720.82,
       "heats_processed": 68,
       "num_opponents": 14,
-      "rank": 7
+      "rank": 8
     },
     {
       "competitor": "Angela Kuryshova",
@@ -77,7 +86,7 @@
       "initial_elo": 1758.88,
       "heats_processed": 10,
       "num_opponents": 10,
-      "rank": 8
+      "rank": 9
     },
     {
       "competitor": "Emily Mak",
@@ -86,15 +95,6 @@
       "initial_elo": 1685.83,
       "heats_processed": 46,
       "num_opponents": 2,
-      "rank": 9
-    },
-    {
-      "competitor": "Dominic Seigler",
-      "partner": "Melinda Piekstra",
-      "elo": 1718.68,
-      "initial_elo": 1763.43,
-      "heats_processed": 12,
-      "num_opponents": 14,
       "rank": 10
     },
     {
@@ -107,22 +107,13 @@
       "rank": 11
     },
     {
-      "competitor": "Dominic Seigler",
-      "partner": "Vicky Le",
-      "elo": 1696.41,
-      "initial_elo": 1729.67,
-      "heats_processed": 21,
-      "num_opponents": 5,
-      "rank": 12
-    },
-    {
       "competitor": "Luisa Alvarez",
       "partner": "Moses Ramos",
       "elo": 1692.43,
       "initial_elo": 1526.42,
       "heats_processed": 15,
       "num_opponents": 16,
-      "rank": 13
+      "rank": 12
     },
     {
       "competitor": "Elena Nesterova",
@@ -131,7 +122,7 @@
       "initial_elo": 1648.23,
       "heats_processed": 5,
       "num_opponents": 8,
-      "rank": 14
+      "rank": 13
     },
     {
       "competitor": "Roman Italyankin",
@@ -140,7 +131,7 @@
       "initial_elo": 1709.01,
       "heats_processed": 12,
       "num_opponents": 4,
-      "rank": 15
+      "rank": 14
     },
     {
       "competitor": "Kristina Kudelko",
@@ -149,7 +140,7 @@
       "initial_elo": 1621.04,
       "heats_processed": 13,
       "num_opponents": 0,
-      "rank": 16
+      "rank": 15
     },
     {
       "competitor": "Dang Ly",
@@ -158,7 +149,7 @@
       "initial_elo": 1650.0,
       "heats_processed": 9,
       "num_opponents": 0,
-      "rank": 17
+      "rank": 16
     },
     {
       "competitor": "Fonzie Zapata",
@@ -167,7 +158,7 @@
       "initial_elo": 1650.0,
       "heats_processed": 27,
       "num_opponents": 0,
-      "rank": 18
+      "rank": 17
     },
     {
       "competitor": "Andrey Tarasov",
@@ -176,16 +167,7 @@
       "initial_elo": 1741.4,
       "heats_processed": 12,
       "num_opponents": 4,
-      "rank": 19
-    },
-    {
-      "competitor": "Evgeny Malko",
-      "partner": "Kelley Maddox",
-      "elo": 1640.03,
-      "initial_elo": 1423.84,
-      "heats_processed": 13,
-      "num_opponents": 8,
-      "rank": 20
+      "rank": 18
     },
     {
       "competitor": "Kristina Kudelko",
@@ -194,7 +176,7 @@
       "initial_elo": 1548.63,
       "heats_processed": 12,
       "num_opponents": 4,
-      "rank": 21
+      "rank": 19
     },
     {
       "competitor": "Ivan Malkov",
@@ -203,7 +185,7 @@
       "initial_elo": 1669.35,
       "heats_processed": 5,
       "num_opponents": 8,
-      "rank": 22
+      "rank": 20
     },
     {
       "competitor": "Alexander Whyatt",
@@ -212,7 +194,7 @@
       "initial_elo": 1594.65,
       "heats_processed": 15,
       "num_opponents": 16,
-      "rank": 23
+      "rank": 21
     },
     {
       "competitor": "Daniel Buhala",
@@ -221,7 +203,16 @@
       "initial_elo": 1622.92,
       "heats_processed": 33,
       "num_opponents": 0,
-      "rank": 24
+      "rank": 22
+    },
+    {
+      "competitor": "Evgeny Malko",
+      "partner": "Kelley Maddox",
+      "elo": 1614.17,
+      "initial_elo": 1423.84,
+      "heats_processed": 13,
+      "num_opponents": 8,
+      "rank": 23
     },
     {
       "competitor": "Marina Sanchez",
@@ -230,7 +221,7 @@
       "initial_elo": 1602.75,
       "heats_processed": 15,
       "num_opponents": 0,
-      "rank": 25
+      "rank": 24
     },
     {
       "competitor": "Kalea Chantry",
@@ -239,7 +230,7 @@
       "initial_elo": 1559.99,
       "heats_processed": 10,
       "num_opponents": 2,
-      "rank": 26
+      "rank": 25
     },
     {
       "competitor": "Leon Fernandez",
@@ -248,6 +239,15 @@
       "initial_elo": 1560.64,
       "heats_processed": 1,
       "num_opponents": 3,
+      "rank": 26
+    },
+    {
+      "competitor": "Dominic Seigler",
+      "partner": "Vicky Le",
+      "elo": 1587.39,
+      "initial_elo": 1488.12,
+      "heats_processed": 21,
+      "num_opponents": 5,
       "rank": 27
     },
     {
@@ -287,22 +287,13 @@
       "rank": 31
     },
     {
-      "competitor": "Mishka Teleha",
-      "partner": "Oleg Teleha",
-      "elo": 1558.57,
-      "initial_elo": 1535.22,
-      "heats_processed": 8,
-      "num_opponents": 14,
-      "rank": 32
-    },
-    {
       "competitor": "Chris Henzie",
       "partner": "Rebecca Henzie",
       "elo": 1556.7,
       "initial_elo": 1556.7,
       "heats_processed": 5,
       "num_opponents": 0,
-      "rank": 33
+      "rank": 32
     },
     {
       "competitor": "Bella Bautista",
@@ -311,7 +302,7 @@
       "initial_elo": 1523.68,
       "heats_processed": 11,
       "num_opponents": 2,
-      "rank": 34
+      "rank": 33
     },
     {
       "competitor": "Boris Basin",
@@ -320,6 +311,15 @@
       "initial_elo": 1523.62,
       "heats_processed": 5,
       "num_opponents": 6,
+      "rank": 34
+    },
+    {
+      "competitor": "Mishka Teleha",
+      "partner": "Oleg Teleha",
+      "elo": 1543.71,
+      "initial_elo": 1535.22,
+      "heats_processed": 8,
+      "num_opponents": 14,
       "rank": 35
     },
     {
@@ -440,22 +440,13 @@
       "rank": 48
     },
     {
-      "competitor": "Danielle Blunt",
-      "partner": "Oleksii Boiko",
-      "elo": 1483.24,
-      "initial_elo": 1470.17,
-      "heats_processed": 19,
-      "num_opponents": 8,
-      "rank": 49
-    },
-    {
       "competitor": "Christi Kale",
       "partner": "Joseph Murphy",
       "elo": 1480.02,
       "initial_elo": 1487.5,
       "heats_processed": 3,
       "num_opponents": 3,
-      "rank": 50
+      "rank": 49
     },
     {
       "competitor": "Alisa Radiush",
@@ -464,7 +455,7 @@
       "initial_elo": 1478.75,
       "heats_processed": 20,
       "num_opponents": 0,
-      "rank": 51
+      "rank": 50
     },
     {
       "competitor": "Aahrone Bakhvala",
@@ -473,7 +464,7 @@
       "initial_elo": 1427.94,
       "heats_processed": 24,
       "num_opponents": 2,
-      "rank": 52
+      "rank": 51
     },
     {
       "competitor": "Dennis Sy",
@@ -482,16 +473,7 @@
       "initial_elo": 1456.76,
       "heats_processed": 12,
       "num_opponents": 0,
-      "rank": 53
-    },
-    {
-      "competitor": "Danielle Blunt",
-      "partner": "Oleg Teleha",
-      "elo": 1471.59,
-      "initial_elo": 1484.18,
-      "heats_processed": 24,
-      "num_opponents": 6,
-      "rank": 54
+      "rank": 52
     },
     {
       "competitor": "Ivan Nikitin",
@@ -500,7 +482,7 @@
       "initial_elo": 1451.15,
       "heats_processed": 5,
       "num_opponents": 4,
-      "rank": 55
+      "rank": 53
     },
     {
       "competitor": "Anna Shahbazyan",
@@ -509,7 +491,7 @@
       "initial_elo": 1468.63,
       "heats_processed": 12,
       "num_opponents": 0,
-      "rank": 56
+      "rank": 54
     },
     {
       "competitor": "Annika Johnson",
@@ -518,7 +500,16 @@
       "initial_elo": 1584.03,
       "heats_processed": 27,
       "num_opponents": 30,
-      "rank": 57
+      "rank": 55
+    },
+    {
+      "competitor": "Danielle Blunt",
+      "partner": "Oleksii Boiko",
+      "elo": 1456.08,
+      "initial_elo": 1470.17,
+      "heats_processed": 19,
+      "num_opponents": 8,
+      "rank": 56
     },
     {
       "competitor": "Anna Sergeenko",
@@ -527,7 +518,7 @@
       "initial_elo": 1455.33,
       "heats_processed": 4,
       "num_opponents": 0,
-      "rank": 58
+      "rank": 57
     },
     {
       "competitor": "Georgeann  Nicol",
@@ -536,7 +527,7 @@
       "initial_elo": 1325.77,
       "heats_processed": 11,
       "num_opponents": 2,
-      "rank": 59
+      "rank": 58
     },
     {
       "competitor": "Hanna Pierce",
@@ -545,7 +536,7 @@
       "initial_elo": 1573.55,
       "heats_processed": 9,
       "num_opponents": 16,
-      "rank": 60
+      "rank": 59
     },
     {
       "competitor": "Moses Ramos",
@@ -554,6 +545,15 @@
       "initial_elo": 1509.63,
       "heats_processed": 36,
       "num_opponents": 4,
+      "rank": 60
+    },
+    {
+      "competitor": "Danielle Blunt",
+      "partner": "Oleg Teleha",
+      "elo": 1437.65,
+      "initial_elo": 1484.18,
+      "heats_processed": 24,
+      "num_opponents": 6,
       "rank": 61
     },
     {
@@ -665,22 +665,13 @@
       "rank": 73
     },
     {
-      "competitor": "Dawn Stone",
-      "partner": "Oleg Teleha",
-      "elo": 1377.22,
-      "initial_elo": 1540.97,
-      "heats_processed": 24,
-      "num_opponents": 2,
-      "rank": 74
-    },
-    {
       "competitor": "Anna Sergeenko",
       "partner": "Lelie Takahashi",
       "elo": 1371.89,
       "initial_elo": 1355.56,
       "heats_processed": 4,
       "num_opponents": 0,
-      "rank": 75
+      "rank": 74
     },
     {
       "competitor": "Neerja Saxena",
@@ -689,7 +680,7 @@
       "initial_elo": 1476.1,
       "heats_processed": 43,
       "num_opponents": 2,
-      "rank": 76
+      "rank": 75
     },
     {
       "competitor": "Alex Zagrean",
@@ -698,7 +689,7 @@
       "initial_elo": 1400.0,
       "heats_processed": 6,
       "num_opponents": 2,
-      "rank": 77
+      "rank": 76
     },
     {
       "competitor": "Nikki Carnahan",
@@ -707,7 +698,7 @@
       "initial_elo": 1400.0,
       "heats_processed": 90,
       "num_opponents": 0,
-      "rank": 78
+      "rank": 77
     },
     {
       "competitor": "Anne Montserrat",
@@ -716,7 +707,7 @@
       "initial_elo": 1348.32,
       "heats_processed": 20,
       "num_opponents": 0,
-      "rank": 79
+      "rank": 78
     },
     {
       "competitor": "Alexandra Karapetyan",
@@ -725,7 +716,7 @@
       "initial_elo": 1356.49,
       "heats_processed": 3,
       "num_opponents": 0,
-      "rank": 80
+      "rank": 79
     },
     {
       "competitor": "Ani Matevosyan",
@@ -734,7 +725,7 @@
       "initial_elo": 1356.49,
       "heats_processed": 3,
       "num_opponents": 0,
-      "rank": 81
+      "rank": 80
     },
     {
       "competitor": "Inessa Simonyan",
@@ -743,7 +734,7 @@
       "initial_elo": 1356.49,
       "heats_processed": 2,
       "num_opponents": 0,
-      "rank": 82
+      "rank": 81
     },
     {
       "competitor": "Izabella Matevosyan",
@@ -752,7 +743,7 @@
       "initial_elo": 1356.49,
       "heats_processed": 3,
       "num_opponents": 0,
-      "rank": 83
+      "rank": 82
     },
     {
       "competitor": "Jason Lozin",
@@ -761,7 +752,7 @@
       "initial_elo": 1356.49,
       "heats_processed": 8,
       "num_opponents": 0,
-      "rank": 84
+      "rank": 83
     },
     {
       "competitor": "Jason Lozin",
@@ -770,7 +761,7 @@
       "initial_elo": 1356.49,
       "heats_processed": 3,
       "num_opponents": 0,
-      "rank": 85
+      "rank": 84
     },
     {
       "competitor": "Oleg Suvorov",
@@ -779,7 +770,7 @@
       "initial_elo": 1397.38,
       "heats_processed": 36,
       "num_opponents": 2,
-      "rank": 86
+      "rank": 85
     },
     {
       "competitor": "Anne Montserrat",
@@ -788,7 +779,7 @@
       "initial_elo": 1327.99,
       "heats_processed": 17,
       "num_opponents": 6,
-      "rank": 87
+      "rank": 86
     },
     {
       "competitor": "Daniel Sikkema",
@@ -797,7 +788,7 @@
       "initial_elo": 1368.19,
       "heats_processed": 10,
       "num_opponents": 14,
-      "rank": 88
+      "rank": 87
     },
     {
       "competitor": "Nikki Carnahan",
@@ -806,7 +797,7 @@
       "initial_elo": 1400.0,
       "heats_processed": 31,
       "num_opponents": 5,
-      "rank": 89
+      "rank": 88
     },
     {
       "competitor": "Anne Montserrat",
@@ -815,7 +806,7 @@
       "initial_elo": 1323.95,
       "heats_processed": 20,
       "num_opponents": 0,
-      "rank": 90
+      "rank": 89
     },
     {
       "competitor": "Ivan Romanov",
@@ -824,7 +815,7 @@
       "initial_elo": 1380.1,
       "heats_processed": 22,
       "num_opponents": 8,
-      "rank": 91
+      "rank": 90
     },
     {
       "competitor": "Alla Novikova",
@@ -833,6 +824,15 @@
       "initial_elo": 1387.58,
       "heats_processed": 20,
       "num_opponents": 10,
+      "rank": 91
+    },
+    {
+      "competitor": "Dawn Stone",
+      "partner": "Oleg Teleha",
+      "elo": 1318.08,
+      "initial_elo": 1540.97,
+      "heats_processed": 24,
+      "num_opponents": 2,
       "rank": 92
     },
     {
@@ -854,21 +854,21 @@
       "rank": 94
     },
     {
-      "competitor": "Dawn Stone",
-      "partner": "Taisiia Likhachev",
-      "elo": 1259.82,
-      "initial_elo": 1430.68,
-      "heats_processed": 22,
-      "num_opponents": 4,
-      "rank": 95
-    },
-    {
       "competitor": "Kristina Kuvshynov",
       "partner": "Yuriy Kuvshynov",
       "elo": 1247.18,
       "initial_elo": 1326.59,
       "heats_processed": 18,
       "num_opponents": 18,
+      "rank": 95
+    },
+    {
+      "competitor": "Dawn Stone",
+      "partner": "Taisiia Likhachev",
+      "elo": 1230.35,
+      "initial_elo": 1430.68,
+      "heats_processed": 22,
+      "num_opponents": 4,
       "rank": 96
     },
     {
