@@ -1,12 +1,30 @@
 {
   "competitions": [
     {
+      "cyi": 2,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2003-05-08",
+      "end_date": "2003-05-10",
+      "published": false
+    },
+    {
       "cyi": 3,
       "competition_id": 12,
       "name": "California Open DanceSport Championships",
       "location": "Irvine, CA",
       "start_date": "2004-02-12",
       "end_date": "2004-02-15",
+      "published": false
+    },
+    {
+      "cyi": 4,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2004-05-06",
+      "end_date": "2004-05-08",
       "published": false
     },
     {
@@ -19,12 +37,30 @@
       "published": false
     },
     {
+      "cyi": 7,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2005-05-05",
+      "end_date": "2005-05-07",
+      "published": false
+    },
+    {
       "cyi": 9,
       "competition_id": 12,
       "name": "California Open DanceSport Championships",
       "location": "Irvine, CA",
       "start_date": "2006-02-16",
       "end_date": "2006-02-19",
+      "published": false
+    },
+    {
+      "cyi": 11,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2006-05-05",
+      "end_date": "2006-05-07",
       "published": false
     },
     {
@@ -43,6 +79,15 @@
       "location": "Irvine, CA",
       "start_date": "2007-02-15",
       "end_date": "2007-02-18",
+      "published": false
+    },
+    {
+      "cyi": 16,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2007-05-10",
+      "end_date": "2007-05-12",
       "published": false
     },
     {
@@ -70,6 +115,15 @@
       "location": "Milwaukee, WI",
       "start_date": "2008-04-16",
       "end_date": "2008-04-20",
+      "published": false
+    },
+    {
+      "cyi": 23,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2008-05-08",
+      "end_date": "2008-05-10",
       "published": false
     },
     {
@@ -109,6 +163,15 @@
       "published": false
     },
     {
+      "cyi": 28,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2009-05-07",
+      "end_date": "2009-05-09",
+      "published": false
+    },
+    {
       "cyi": 33,
       "competition_id": 7,
       "name": "Nashville Starz Dance Spectacular",
@@ -127,7 +190,7 @@
       "published": false
     },
     {
-      "cyi": 38,
+      "cyi": 31,
       "competition_id": 12,
       "name": "California Open DanceSport Championships",
       "location": "Irvine, CA",
@@ -136,7 +199,7 @@
       "published": false
     },
     {
-      "cyi": 31,
+      "cyi": 38,
       "competition_id": 12,
       "name": "California Open DanceSport Championships",
       "location": "Irvine, CA",
@@ -160,6 +223,15 @@
       "location": "Milwaukee, WI",
       "start_date": "2010-04-14",
       "end_date": "2010-04-18",
+      "published": false
+    },
+    {
+      "cyi": 34,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2010-05-13",
+      "end_date": "2010-05-15",
       "published": false
     },
     {
@@ -217,6 +289,15 @@
       "published": false
     },
     {
+      "cyi": 45,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2011-05-05",
+      "end_date": "2011-05-07",
+      "published": false
+    },
+    {
       "cyi": 50,
       "competition_id": 7,
       "name": "Nashville Starz Dance Spectacular",
@@ -259,6 +340,15 @@
       "location": "Milwaukee, WI",
       "start_date": "2012-04-25",
       "end_date": "2012-04-29",
+      "published": false
+    },
+    {
+      "cyi": 49,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2012-05-10",
+      "end_date": "2012-05-12",
       "published": false
     },
     {
@@ -313,6 +403,15 @@
       "location": "Milwaukee, WI",
       "start_date": "2013-04-24",
       "end_date": "2013-04-28",
+      "published": false
+    },
+    {
+      "cyi": 71,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2013-05-09",
+      "end_date": "2013-05-11",
       "published": false
     },
     {
@@ -403,6 +502,15 @@
       "location": "Milwaukee, WI",
       "start_date": "2014-04-23",
       "end_date": "2014-04-27",
+      "published": false
+    },
+    {
+      "cyi": 82,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2014-05-08",
+      "end_date": "2014-05-10",
       "published": false
     },
     {
@@ -520,6 +628,15 @@
       "location": "Milwaukee, WI",
       "start_date": "2015-04-26",
       "end_date": "2015-05-01",
+      "published": false
+    },
+    {
+      "cyi": 100,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2015-05-07",
+      "end_date": "2015-05-09",
       "published": false
     },
     {
@@ -655,6 +772,15 @@
       "location": "Stamford, CT",
       "start_date": "2016-05-01",
       "end_date": "2016-05-01",
+      "published": false
+    },
+    {
+      "cyi": 114,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2016-05-05",
+      "end_date": "2016-05-07",
       "published": false
     },
     {
@@ -916,6 +1042,15 @@
       "location": "Stamford, CT",
       "start_date": "2017-05-07",
       "end_date": "2017-05-07",
+      "published": false
+    },
+    {
+      "cyi": 137,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2017-05-11",
+      "end_date": "2017-05-13",
       "published": false
     },
     {
@@ -1216,19 +1351,19 @@
       "published": false
     },
     {
-      "cyi": 1431,
-      "competition_id": 160,
-      "name": "Boston Dancesport Cup",
-      "location": "Framingham, MA",
+      "cyi": 1325,
+      "competition_id": 155,
+      "name": "California Chic Classic",
+      "location": "Torrance, CA",
       "start_date": "2018-01-20",
       "end_date": "2018-01-20",
       "published": false
     },
     {
-      "cyi": 1325,
-      "competition_id": 155,
-      "name": "California Chic Classic",
-      "location": "Torrance, CA",
+      "cyi": 1431,
+      "competition_id": 160,
+      "name": "Boston Dancesport Cup",
+      "location": "Framingham, MA",
       "start_date": "2018-01-20",
       "end_date": "2018-01-20",
       "published": false
@@ -1432,19 +1567,19 @@
       "published": false
     },
     {
-      "cyi": 1304,
-      "competition_id": 154,
-      "name": "The Royal Ball",
-      "location": "Los Angeles, CA",
+      "cyi": 1243,
+      "competition_id": 151,
+      "name": "Baltimore Dancesport Challenge",
+      "location": "Linthicum Heights, MD",
       "start_date": "2018-03-17",
       "end_date": "2018-03-17",
       "published": false
     },
     {
-      "cyi": 1243,
-      "competition_id": 151,
-      "name": "Baltimore Dancesport Challenge",
-      "location": "Linthicum Heights, MD",
+      "cyi": 1304,
+      "competition_id": 154,
+      "name": "The Royal Ball",
+      "location": "Los Angeles, CA",
       "start_date": "2018-03-17",
       "end_date": "2018-03-17",
       "published": false
@@ -1540,19 +1675,19 @@
       "published": false
     },
     {
-      "cyi": 1376,
-      "competition_id": 157,
-      "name": "OK DanceSport",
-      "location": "Cedar Rapids, IA",
+      "cyi": 1521,
+      "competition_id": 164,
+      "name": "Nashville Ballroom Challenge",
+      "location": "Franklin, TN",
       "start_date": "2018-04-21",
       "end_date": "2018-04-21",
       "published": false
     },
     {
-      "cyi": 1521,
-      "competition_id": 164,
-      "name": "Nashville Ballroom Challenge",
-      "location": "Franklin, TN",
+      "cyi": 1376,
+      "competition_id": 157,
+      "name": "OK DanceSport",
+      "location": "Cedar Rapids, IA",
       "start_date": "2018-04-21",
       "end_date": "2018-04-21",
       "published": false
@@ -1618,6 +1753,15 @@
       "location": "Stamford, CT",
       "start_date": "2018-05-06",
       "end_date": "2018-05-06",
+      "published": false
+    },
+    {
+      "cyi": 170,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2018-05-10",
+      "end_date": "2018-05-12",
       "published": false
     },
     {
@@ -2332,19 +2476,19 @@
       "published": false
     },
     {
-      "cyi": 1432,
-      "competition_id": 160,
-      "name": "Boston Dancesport Cup",
-      "location": "Framingham, MA",
+      "cyi": 1326,
+      "competition_id": 155,
+      "name": "California Chic Classic",
+      "location": "Torrance, CA",
       "start_date": "2019-01-19",
       "end_date": "2019-01-19",
       "published": false
     },
     {
-      "cyi": 1326,
-      "competition_id": 155,
-      "name": "California Chic Classic",
-      "location": "Torrance, CA",
+      "cyi": 1432,
+      "competition_id": 160,
+      "name": "Boston Dancesport Cup",
+      "location": "Framingham, MA",
       "start_date": "2019-01-19",
       "end_date": "2019-01-19",
       "published": false
@@ -2413,19 +2557,19 @@
       "published": false
     },
     {
-      "cyi": 1201,
-      "competition_id": 38,
-      "name": "Colorado Winter Classic",
-      "location": "Greenwood Village, CO",
+      "cyi": 1481,
+      "competition_id": 40,
+      "name": "Utah DanceSport Challenge",
+      "location": "Lehi, UT",
       "start_date": "2019-02-02",
       "end_date": "2019-02-02",
       "published": false
     },
     {
-      "cyi": 1481,
-      "competition_id": 40,
-      "name": "Utah DanceSport Challenge",
-      "location": "Lehi, UT",
+      "cyi": 1201,
+      "competition_id": 38,
+      "name": "Colorado Winter Classic",
+      "location": "Greenwood Village, CO",
       "start_date": "2019-02-02",
       "end_date": "2019-02-02",
       "published": false
@@ -2548,15 +2692,6 @@
       "published": false
     },
     {
-      "cyi": 1244,
-      "competition_id": 151,
-      "name": "Baltimore Dancesport Challenge",
-      "location": "Linthicum Heights, MD",
-      "start_date": "2019-03-16",
-      "end_date": "2019-03-16",
-      "published": false
-    },
-    {
       "cyi": 1305,
       "competition_id": 154,
       "name": "The Royal Ball",
@@ -2564,6 +2699,15 @@
       "start_date": "2019-03-16",
       "end_date": "2019-03-16",
       "published": true
+    },
+    {
+      "cyi": 1244,
+      "competition_id": 151,
+      "name": "Baltimore Dancesport Challenge",
+      "location": "Linthicum Heights, MD",
+      "start_date": "2019-03-16",
+      "end_date": "2019-03-16",
+      "published": false
     },
     {
       "cyi": 996,
@@ -2734,6 +2878,15 @@
       "location": "Old Greenwich, CT",
       "start_date": "2019-05-05",
       "end_date": "2019-05-05",
+      "published": false
+    },
+    {
+      "cyi": 183,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2019-05-09",
+      "end_date": "2019-05-11",
       "published": false
     },
     {
@@ -2971,19 +3124,19 @@
       "published": false
     },
     {
-      "cyi": 1254,
-      "competition_id": 65,
-      "name": "Orlando Dance Classic",
-      "location": "Orlando, FL",
+      "cyi": 1293,
+      "competition_id": 64,
+      "name": "North Carolina Open",
+      "location": "Charlotte, NC",
       "start_date": "2019-07-20",
       "end_date": "2019-07-20",
       "published": false
     },
     {
-      "cyi": 1293,
-      "competition_id": 64,
-      "name": "North Carolina Open",
-      "location": "Charlotte, NC",
+      "cyi": 1254,
+      "competition_id": 65,
+      "name": "Orlando Dance Classic",
+      "location": "Orlando, FL",
       "start_date": "2019-07-20",
       "end_date": "2019-07-20",
       "published": false
@@ -3223,19 +3376,19 @@
       "published": false
     },
     {
-      "cyi": 1284,
-      "competition_id": 153,
-      "name": "Nashville Ballroom Bash",
-      "location": "Nashville, TN",
+      "cyi": 1169,
+      "competition_id": 86,
+      "name": "Jacksonville Star Ball",
+      "location": "Jacksonville, FL",
       "start_date": "2019-10-05",
       "end_date": "2019-10-05",
       "published": false
     },
     {
-      "cyi": 1169,
-      "competition_id": 86,
-      "name": "Jacksonville Star Ball",
-      "location": "Jacksonville, FL",
+      "cyi": 1284,
+      "competition_id": 153,
+      "name": "Nashville Ballroom Bash",
+      "location": "Nashville, TN",
       "start_date": "2019-10-05",
       "end_date": "2019-10-05",
       "published": false
@@ -3250,19 +3403,19 @@
       "published": false
     },
     {
-      "cyi": 1034,
-      "competition_id": 30,
-      "name": "Elite Dancesport",
-      "location": "Irvine, CA",
+      "cyi": 1006,
+      "competition_id": 88,
+      "name": "Chicago Harvest Moon Ball DanceSport Championships",
+      "location": "Oak Brook, IL",
       "start_date": "2019-10-10",
       "end_date": "2019-10-13",
       "published": false
     },
     {
-      "cyi": 1006,
-      "competition_id": 88,
-      "name": "Chicago Harvest Moon Ball DanceSport Championships",
-      "location": "Oak Brook, IL",
+      "cyi": 1034,
+      "competition_id": 30,
+      "name": "Elite Dancesport",
+      "location": "Irvine, CA",
       "start_date": "2019-10-10",
       "end_date": "2019-10-13",
       "published": false
@@ -3493,19 +3646,19 @@
       "published": false
     },
     {
-      "cyi": 1433,
-      "competition_id": 160,
-      "name": "Boston Dancesport Cup",
-      "location": "Framingham, MA",
+      "cyi": 1327,
+      "competition_id": 155,
+      "name": "California Chic Classic",
+      "location": "Torrance, CA",
       "start_date": "2020-01-18",
       "end_date": "2020-01-18",
       "published": false
     },
     {
-      "cyi": 1327,
-      "competition_id": 155,
-      "name": "California Chic Classic",
-      "location": "Torrance, CA",
+      "cyi": 1433,
+      "competition_id": 160,
+      "name": "Boston Dancesport Cup",
+      "location": "Framingham, MA",
       "start_date": "2020-01-18",
       "end_date": "2020-01-18",
       "published": false
@@ -3556,6 +3709,15 @@
       "published": false
     },
     {
+      "cyi": 1482,
+      "competition_id": 40,
+      "name": "Utah DanceSport Challenge",
+      "location": "Lehi, UT",
+      "start_date": "2020-02-01",
+      "end_date": "2020-02-01",
+      "published": false
+    },
+    {
       "cyi": 1202,
       "competition_id": 38,
       "name": "Colorado Winter Classic",
@@ -3569,15 +3731,6 @@
       "competition_id": 43,
       "name": "Aloha Ball",
       "location": "Honolulu, HI",
-      "start_date": "2020-02-01",
-      "end_date": "2020-02-01",
-      "published": false
-    },
-    {
-      "cyi": 1482,
-      "competition_id": 40,
-      "name": "Utah DanceSport Challenge",
-      "location": "Lehi, UT",
       "start_date": "2020-02-01",
       "end_date": "2020-02-01",
       "published": false
@@ -4132,6 +4285,15 @@
       "published": false
     },
     {
+      "cyi": 266,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2021-05-06",
+      "end_date": "2021-05-08",
+      "published": false
+    },
+    {
       "cyi": 540,
       "competition_id": 115,
       "name": "Crown Jewel of Dancesport",
@@ -4366,15 +4528,6 @@
       "published": false
     },
     {
-      "cyi": 890,
-      "competition_id": 69,
-      "name": "Heart of America DanceSport Championships",
-      "location": "Kansas City, MO",
-      "start_date": "2021-08-11",
-      "end_date": "2021-08-14",
-      "published": false
-    },
-    {
       "cyi": 1464,
       "competition_id": 24,
       "name": "San Diego Open DanceSport Classic",
@@ -4382,6 +4535,15 @@
       "start_date": "2021-08-11",
       "end_date": "2021-08-14",
       "published": true
+    },
+    {
+      "cyi": 890,
+      "competition_id": 69,
+      "name": "Heart of America DanceSport Championships",
+      "location": "Kansas City, MO",
+      "start_date": "2021-08-11",
+      "end_date": "2021-08-14",
+      "published": false
     },
     {
       "cyi": 1534,
@@ -4447,19 +4609,19 @@
       "published": true
     },
     {
-      "cyi": 519,
-      "competition_id": 80,
-      "name": "Cleveland Dancesport",
-      "location": "Cleveland, OH",
+      "cyi": 450,
+      "competition_id": 78,
+      "name": "Galaxy Dance Festival",
+      "location": "Phoenix, AZ",
       "start_date": "2021-09-16",
       "end_date": "2021-09-18",
       "published": false
     },
     {
-      "cyi": 450,
-      "competition_id": 78,
-      "name": "Galaxy Dance Festival",
-      "location": "Phoenix, AZ",
+      "cyi": 519,
+      "competition_id": 80,
+      "name": "Cleveland Dancesport",
+      "location": "Cleveland, OH",
       "start_date": "2021-09-16",
       "end_date": "2021-09-18",
       "published": false
@@ -4510,15 +4672,6 @@
       "published": false
     },
     {
-      "cyi": 1036,
-      "competition_id": 30,
-      "name": "Elite Dancesport",
-      "location": "Irvine, CA",
-      "start_date": "2021-10-07",
-      "end_date": "2021-10-10",
-      "published": true
-    },
-    {
       "cyi": 1008,
       "competition_id": 88,
       "name": "Chicago Harvest Moon Ball DanceSport Championships",
@@ -4526,6 +4679,15 @@
       "start_date": "2021-10-07",
       "end_date": "2021-10-10",
       "published": false
+    },
+    {
+      "cyi": 1036,
+      "competition_id": 30,
+      "name": "Elite Dancesport",
+      "location": "Irvine, CA",
+      "start_date": "2021-10-07",
+      "end_date": "2021-10-10",
+      "published": true
     },
     {
       "cyi": 1171,
@@ -4825,19 +4987,19 @@
       "published": false
     },
     {
-      "cyi": 1545,
-      "competition_id": 43,
-      "name": "Aloha Ball",
-      "location": "Honolulu, HI",
+      "cyi": 1484,
+      "competition_id": 40,
+      "name": "Utah DanceSport Challenge",
+      "location": "Lehi, UT",
       "start_date": "2022-02-05",
       "end_date": "2022-02-05",
       "published": true
     },
     {
-      "cyi": 1484,
-      "competition_id": 40,
-      "name": "Utah DanceSport Challenge",
-      "location": "Lehi, UT",
+      "cyi": 1545,
+      "competition_id": 43,
+      "name": "Aloha Ball",
+      "location": "Honolulu, HI",
       "start_date": "2022-02-05",
       "end_date": "2022-02-05",
       "published": true
@@ -4960,19 +5122,19 @@
       "published": false
     },
     {
-      "cyi": 1247,
-      "competition_id": 151,
-      "name": "Baltimore Dancesport Challenge",
-      "location": "Linthicum Heights, MD",
+      "cyi": 1308,
+      "competition_id": 154,
+      "name": "The Royal Ball",
+      "location": "Los Angeles, CA",
       "start_date": "2022-03-19",
       "end_date": "2022-03-19",
       "published": true
     },
     {
-      "cyi": 1308,
-      "competition_id": 154,
-      "name": "The Royal Ball",
-      "location": "Los Angeles, CA",
+      "cyi": 1247,
+      "competition_id": 151,
+      "name": "Baltimore Dancesport Challenge",
+      "location": "Linthicum Heights, MD",
       "start_date": "2022-03-19",
       "end_date": "2022-03-19",
       "published": true
@@ -5005,15 +5167,6 @@
       "published": false
     },
     {
-      "cyi": 751,
-      "competition_id": 55,
-      "name": "The Ball at the San Francisco Open Dancesport Championships",
-      "location": "Burlingame, CA",
-      "start_date": "2022-03-31",
-      "end_date": "2022-04-03",
-      "published": true
-    },
-    {
       "cyi": 834,
       "competition_id": 21,
       "name": "Indianapolis Open Dancesport Competition",
@@ -5021,6 +5174,15 @@
       "start_date": "2022-03-31",
       "end_date": "2022-04-03",
       "published": false
+    },
+    {
+      "cyi": 751,
+      "competition_id": 55,
+      "name": "The Ball at the San Francisco Open Dancesport Championships",
+      "location": "Burlingame, CA",
+      "start_date": "2022-03-31",
+      "end_date": "2022-04-03",
+      "published": true
     },
     {
       "cyi": 1078,
@@ -5113,6 +5275,15 @@
       "published": false
     },
     {
+      "cyi": 267,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2022-05-05",
+      "end_date": "2022-05-07",
+      "published": false
+    },
+    {
       "cyi": 1494,
       "competition_id": 29,
       "name": "Pacific Grand Ball",
@@ -5149,15 +5320,6 @@
       "published": false
     },
     {
-      "cyi": 1391,
-      "competition_id": 158,
-      "name": "Go Wild Minneapolis Dancesport",
-      "location": "Bloomington, MN",
-      "start_date": "2022-05-21",
-      "end_date": "2022-05-21",
-      "published": false
-    },
-    {
       "cyi": 1132,
       "competition_id": 146,
       "name": "Las Vegas Classic",
@@ -5165,6 +5327,15 @@
       "start_date": "2022-05-21",
       "end_date": "2022-05-21",
       "published": true
+    },
+    {
+      "cyi": 1391,
+      "competition_id": 158,
+      "name": "Go Wild Minneapolis Dancesport",
+      "location": "Bloomington, MN",
+      "start_date": "2022-05-21",
+      "end_date": "2022-05-21",
+      "published": false
     },
     {
       "cyi": 843,
@@ -5545,15 +5716,6 @@
       "published": false
     },
     {
-      "cyi": 1037,
-      "competition_id": 30,
-      "name": "Elite Dancesport",
-      "location": "Irvine, CA",
-      "start_date": "2022-10-06",
-      "end_date": "2022-10-09",
-      "published": true
-    },
-    {
       "cyi": 1009,
       "competition_id": 88,
       "name": "Chicago Harvest Moon Ball DanceSport Championships",
@@ -5561,6 +5723,15 @@
       "start_date": "2022-10-06",
       "end_date": "2022-10-09",
       "published": false
+    },
+    {
+      "cyi": 1037,
+      "competition_id": 30,
+      "name": "Elite Dancesport",
+      "location": "Irvine, CA",
+      "start_date": "2022-10-06",
+      "end_date": "2022-10-09",
+      "published": true
     },
     {
       "cyi": 1172,
@@ -5806,6 +5977,15 @@
       "published": true
     },
     {
+      "cyi": 1330,
+      "competition_id": 155,
+      "name": "California Chic Classic",
+      "location": "Torrance, CA",
+      "start_date": "2023-01-21",
+      "end_date": "2023-01-21",
+      "published": false
+    },
+    {
       "cyi": 1436,
       "competition_id": 160,
       "name": "Boston Dancesport Cup",
@@ -5822,15 +6002,6 @@
       "start_date": "2023-01-21",
       "end_date": "2023-01-21",
       "published": true
-    },
-    {
-      "cyi": 1330,
-      "competition_id": 155,
-      "name": "California Chic Classic",
-      "location": "Torrance, CA",
-      "start_date": "2023-01-21",
-      "end_date": "2023-01-21",
-      "published": false
     },
     {
       "cyi": 1068,
@@ -6076,19 +6247,19 @@
       "published": true
     },
     {
-      "cyi": 752,
-      "competition_id": 55,
-      "name": "The Ball at the San Francisco Open Dancesport Championships",
-      "location": "Burlingame, CA",
+      "cyi": 835,
+      "competition_id": 21,
+      "name": "Indianapolis Open Dancesport Competition",
+      "location": "Indianapolis, IN",
       "start_date": "2023-03-30",
       "end_date": "2023-04-02",
       "published": true
     },
     {
-      "cyi": 835,
-      "competition_id": 21,
-      "name": "Indianapolis Open Dancesport Competition",
-      "location": "Indianapolis, IN",
+      "cyi": 752,
+      "competition_id": 55,
+      "name": "The Ball at the San Francisco Open Dancesport Championships",
+      "location": "Burlingame, CA",
       "start_date": "2023-03-30",
       "end_date": "2023-04-02",
       "published": true
@@ -6200,6 +6371,15 @@
       "start_date": "2023-05-11",
       "end_date": "2023-05-13",
       "published": true
+    },
+    {
+      "cyi": 268,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2023-05-11",
+      "end_date": "2023-05-13",
+      "published": false
     },
     {
       "cyi": 513,
@@ -6616,19 +6796,19 @@
       "published": true
     },
     {
-      "cyi": 1287,
-      "competition_id": 153,
-      "name": "Nashville Ballroom Bash",
-      "location": "Nashville, TN",
+      "cyi": 1173,
+      "competition_id": 86,
+      "name": "Jacksonville Star Ball",
+      "location": "Jacksonville, FL",
       "start_date": "2023-10-07",
       "end_date": "2023-10-07",
       "published": false
     },
     {
-      "cyi": 1173,
-      "competition_id": 86,
-      "name": "Jacksonville Star Ball",
-      "location": "Jacksonville, FL",
+      "cyi": 1287,
+      "competition_id": 153,
+      "name": "Nashville Ballroom Bash",
+      "location": "Nashville, TN",
       "start_date": "2023-10-07",
       "end_date": "2023-10-07",
       "published": false
@@ -6643,19 +6823,19 @@
       "published": true
     },
     {
-      "cyi": 1038,
-      "competition_id": 30,
-      "name": "Elite Dancesport",
-      "location": "Irvine, CA",
+      "cyi": 1010,
+      "competition_id": 88,
+      "name": "Chicago Harvest Moon Ball DanceSport Championships",
+      "location": "Oak Brook, IL",
       "start_date": "2023-10-12",
       "end_date": "2023-10-15",
       "published": true
     },
     {
-      "cyi": 1010,
-      "competition_id": 88,
-      "name": "Chicago Harvest Moon Ball DanceSport Championships",
-      "location": "Oak Brook, IL",
+      "cyi": 1038,
+      "competition_id": 30,
+      "name": "Elite Dancesport",
+      "location": "Irvine, CA",
       "start_date": "2023-10-12",
       "end_date": "2023-10-15",
       "published": true
@@ -6886,19 +7066,19 @@
       "published": true
     },
     {
-      "cyi": 1437,
-      "competition_id": 160,
-      "name": "Boston Dancesport Cup",
-      "location": "Framingham, MA",
+      "cyi": 1331,
+      "competition_id": 155,
+      "name": "California Chic Classic",
+      "location": "Torrance, CA",
       "start_date": "2024-01-20",
       "end_date": "2024-01-20",
       "published": true
     },
     {
-      "cyi": 1331,
-      "competition_id": 155,
-      "name": "California Chic Classic",
-      "location": "Torrance, CA",
+      "cyi": 1437,
+      "competition_id": 160,
+      "name": "Boston Dancesport Cup",
+      "location": "Framingham, MA",
       "start_date": "2024-01-20",
       "end_date": "2024-01-20",
       "published": true
@@ -6967,19 +7147,19 @@
       "published": true
     },
     {
-      "cyi": 1547,
-      "competition_id": 43,
-      "name": "Aloha Ball",
-      "location": "Honolulu, HI",
+      "cyi": 1486,
+      "competition_id": 40,
+      "name": "Utah DanceSport Challenge",
+      "location": "Lehi, UT",
       "start_date": "2024-02-03",
       "end_date": "2024-02-03",
       "published": true
     },
     {
-      "cyi": 1486,
-      "competition_id": 40,
-      "name": "Utah DanceSport Challenge",
-      "location": "Lehi, UT",
+      "cyi": 1547,
+      "competition_id": 43,
+      "name": "Aloha Ball",
+      "location": "Honolulu, HI",
       "start_date": "2024-02-03",
       "end_date": "2024-02-03",
       "published": true
@@ -7192,6 +7372,15 @@
       "published": true
     },
     {
+      "cyi": 1447,
+      "competition_id": 161,
+      "name": "Patriot Dance Festival",
+      "location": "Mansfield, MA",
+      "start_date": "2024-04-20",
+      "end_date": "2024-04-20",
+      "published": false
+    },
+    {
       "cyi": 1527,
       "competition_id": 164,
       "name": "Nashville Ballroom Challenge",
@@ -7205,15 +7394,6 @@
       "competition_id": 157,
       "name": "OK DanceSport",
       "location": "Cedar Rapids, IA",
-      "start_date": "2024-04-20",
-      "end_date": "2024-04-20",
-      "published": false
-    },
-    {
-      "cyi": 1447,
-      "competition_id": 161,
-      "name": "Patriot Dance Festival",
-      "location": "Mansfield, MA",
       "start_date": "2024-04-20",
       "end_date": "2024-04-20",
       "published": false
@@ -7270,6 +7450,15 @@
       "location": "Stamford, CT",
       "start_date": "2024-05-04",
       "end_date": "2024-05-04",
+      "published": false
+    },
+    {
+      "cyi": 269,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2024-05-09",
+      "end_date": "2024-05-11",
       "published": false
     },
     {
@@ -7516,15 +7705,6 @@
       "published": true
     },
     {
-      "cyi": 1259,
-      "competition_id": 65,
-      "name": "Orlando Dance Classic",
-      "location": "Orlando, FL",
-      "start_date": "2024-07-20",
-      "end_date": "2024-07-20",
-      "published": false
-    },
-    {
       "cyi": 1298,
       "competition_id": 64,
       "name": "North Carolina Open",
@@ -7532,6 +7712,15 @@
       "start_date": "2024-07-20",
       "end_date": "2024-07-20",
       "published": true
+    },
+    {
+      "cyi": 1259,
+      "competition_id": 65,
+      "name": "Orlando Dance Classic",
+      "location": "Orlando, FL",
+      "start_date": "2024-07-20",
+      "end_date": "2024-07-20",
+      "published": false
     },
     {
       "cyi": 1155,
@@ -7733,15 +7922,6 @@
       "published": true
     },
     {
-      "cyi": 1288,
-      "competition_id": 153,
-      "name": "Nashville Ballroom Bash",
-      "location": "Nashville, TN",
-      "start_date": "2024-10-05",
-      "end_date": "2024-10-05",
-      "published": true
-    },
-    {
       "cyi": 1174,
       "competition_id": 86,
       "name": "Jacksonville Star Ball",
@@ -7751,12 +7931,12 @@
       "published": true
     },
     {
-      "cyi": 1039,
-      "competition_id": 30,
-      "name": "Elite Dancesport",
-      "location": "Irvine, CA",
-      "start_date": "2024-10-10",
-      "end_date": "2024-10-13",
+      "cyi": 1288,
+      "competition_id": 153,
+      "name": "Nashville Ballroom Bash",
+      "location": "Nashville, TN",
+      "start_date": "2024-10-05",
+      "end_date": "2024-10-05",
       "published": true
     },
     {
@@ -7764,6 +7944,15 @@
       "competition_id": 88,
       "name": "Chicago Harvest Moon Ball DanceSport Championships",
       "location": "Chicago, IL",
+      "start_date": "2024-10-10",
+      "end_date": "2024-10-13",
+      "published": true
+    },
+    {
+      "cyi": 1039,
+      "competition_id": 30,
+      "name": "Elite Dancesport",
+      "location": "Irvine, CA",
       "start_date": "2024-10-10",
       "end_date": "2024-10-13",
       "published": true
@@ -7994,6 +8183,15 @@
       "published": true
     },
     {
+      "cyi": 1332,
+      "competition_id": 155,
+      "name": "California Chic Classic",
+      "location": "Garden Grove, CA",
+      "start_date": "2025-01-18",
+      "end_date": "2025-01-18",
+      "published": true
+    },
+    {
       "cyi": 1438,
       "competition_id": 160,
       "name": "Boston Dancesport Cup",
@@ -8007,15 +8205,6 @@
       "competition_id": 38,
       "name": "Colorado Winter Classic",
       "location": "Greenwood Village, CO",
-      "start_date": "2025-01-18",
-      "end_date": "2025-01-18",
-      "published": true
-    },
-    {
-      "cyi": 1332,
-      "competition_id": 155,
-      "name": "California Chic Classic",
-      "location": "Garden Grove, CA",
       "start_date": "2025-01-18",
       "end_date": "2025-01-18",
       "published": true
@@ -8084,19 +8273,19 @@
       "published": true
     },
     {
-      "cyi": 1548,
-      "competition_id": 43,
-      "name": "Aloha Ball",
-      "location": "Honolulu, HI",
+      "cyi": 1487,
+      "competition_id": 40,
+      "name": "Utah DanceSport Challenge",
+      "location": "Lehi, UT",
       "start_date": "2025-02-01",
       "end_date": "2025-02-01",
       "published": true
     },
     {
-      "cyi": 1487,
-      "competition_id": 40,
-      "name": "Utah DanceSport Challenge",
-      "location": "Lehi, UT",
+      "cyi": 1548,
+      "competition_id": 43,
+      "name": "Aloha Ball",
+      "location": "Honolulu, HI",
       "start_date": "2025-02-01",
       "end_date": "2025-02-01",
       "published": true
@@ -8273,19 +8462,19 @@
       "published": true
     },
     {
-      "cyi": 754,
-      "competition_id": 55,
-      "name": "The Ball at the San Francisco Open Dancesport Championships",
-      "location": "Burlingame, CA",
+      "cyi": 837,
+      "competition_id": 21,
+      "name": "Indianapolis Open Dancesport Competition",
+      "location": "Indianapolis, IN",
       "start_date": "2025-04-03",
       "end_date": "2025-04-06",
       "published": true
     },
     {
-      "cyi": 837,
-      "competition_id": 21,
-      "name": "Indianapolis Open Dancesport Competition",
-      "location": "Indianapolis, IN",
+      "cyi": 754,
+      "competition_id": 55,
+      "name": "The Ball at the San Francisco Open Dancesport Championships",
+      "location": "Burlingame, CA",
       "start_date": "2025-04-03",
       "end_date": "2025-04-06",
       "published": true
@@ -8397,6 +8586,15 @@
       "start_date": "2025-05-08",
       "end_date": "2025-05-10",
       "published": true
+    },
+    {
+      "cyi": 270,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2025-05-08",
+      "end_date": "2025-05-10",
+      "published": false
     },
     {
       "cyi": 292,
@@ -8597,15 +8795,6 @@
       "published": true
     },
     {
-      "cyi": 1260,
-      "competition_id": 65,
-      "name": "Orlando Dance Classic",
-      "location": "Orlando, FL",
-      "start_date": "2025-07-19",
-      "end_date": "2025-07-19",
-      "published": false
-    },
-    {
       "cyi": 1299,
       "competition_id": 64,
       "name": "North Carolina Open",
@@ -8613,6 +8802,15 @@
       "start_date": "2025-07-19",
       "end_date": "2025-07-19",
       "published": true
+    },
+    {
+      "cyi": 1260,
+      "competition_id": 65,
+      "name": "Orlando Dance Classic",
+      "location": "Orlando, FL",
+      "start_date": "2025-07-19",
+      "end_date": "2025-07-19",
+      "published": false
     },
     {
       "cyi": 553,
@@ -8760,19 +8958,19 @@
       "published": true
     },
     {
-      "cyi": 534,
-      "competition_id": 114,
-      "name": "Smoky Mountain Invitational",
-      "location": "Gatlinburg, TN",
+      "cyi": 523,
+      "competition_id": 80,
+      "name": "Cleveland Dancesport",
+      "location": "Cleveland, OH",
       "start_date": "2025-09-18",
       "end_date": "2025-09-20",
       "published": true
     },
     {
-      "cyi": 523,
-      "competition_id": 80,
-      "name": "Cleveland Dancesport",
-      "location": "Cleveland, OH",
+      "cyi": 534,
+      "competition_id": 114,
+      "name": "Smoky Mountain Invitational",
+      "location": "Gatlinburg, TN",
       "start_date": "2025-09-18",
       "end_date": "2025-09-20",
       "published": true
@@ -8841,15 +9039,6 @@
       "published": true
     },
     {
-      "cyi": 1289,
-      "competition_id": 153,
-      "name": "Nashville Ballroom Bash",
-      "location": "Nashville, TN",
-      "start_date": "2025-10-04",
-      "end_date": "2025-10-04",
-      "published": true
-    },
-    {
       "cyi": 1175,
       "competition_id": 86,
       "name": "Jacksonville Star Ball",
@@ -8859,12 +9048,12 @@
       "published": true
     },
     {
-      "cyi": 1040,
-      "competition_id": 30,
-      "name": "Elite Dancesport",
-      "location": "Irvine, CA",
-      "start_date": "2025-10-09",
-      "end_date": "2025-10-12",
+      "cyi": 1289,
+      "competition_id": 153,
+      "name": "Nashville Ballroom Bash",
+      "location": "Nashville, TN",
+      "start_date": "2025-10-04",
+      "end_date": "2025-10-04",
       "published": true
     },
     {
@@ -8872,6 +9061,15 @@
       "competition_id": 88,
       "name": "Chicago Harvest Moon Ball DanceSport Championships",
       "location": "Chicago, IL",
+      "start_date": "2025-10-09",
+      "end_date": "2025-10-12",
+      "published": true
+    },
+    {
+      "cyi": 1040,
+      "competition_id": 30,
+      "name": "Elite Dancesport",
+      "location": "Irvine, CA",
       "start_date": "2025-10-09",
       "end_date": "2025-10-12",
       "published": true
@@ -8913,19 +9111,19 @@
       "published": true
     },
     {
-      "cyi": 1665,
-      "competition_id": 93,
-      "name": "Icon DanceSport",
-      "location": "Columbus, OH",
+      "cyi": 1569,
+      "competition_id": 91,
+      "name": "Phoenix Fall Festival",
+      "location": "Phoenix, AZ",
       "start_date": "2025-10-18",
       "end_date": "2025-10-18",
       "published": true
     },
     {
-      "cyi": 1569,
-      "competition_id": 91,
-      "name": "Phoenix Fall Festival",
-      "location": "Phoenix, AZ",
+      "cyi": 1665,
+      "competition_id": 93,
+      "name": "Icon DanceSport",
+      "location": "Columbus, OH",
       "start_date": "2025-10-18",
       "end_date": "2025-10-18",
       "published": true
@@ -9185,19 +9383,19 @@
       "published": false
     },
     {
-      "cyi": 1549,
-      "competition_id": 43,
-      "name": "Aloha Ball",
-      "location": "Honolulu, HI",
+      "cyi": 1488,
+      "competition_id": 40,
+      "name": "Utah DanceSport Challenge",
+      "location": "Orem, UT",
       "start_date": "2026-02-07",
       "end_date": "2026-02-07",
       "published": true
     },
     {
-      "cyi": 1488,
-      "competition_id": 40,
-      "name": "Utah DanceSport Challenge",
-      "location": "Orem, UT",
+      "cyi": 1549,
+      "competition_id": 43,
+      "name": "Aloha Ball",
+      "location": "Honolulu, HI",
       "start_date": "2026-02-07",
       "end_date": "2026-02-07",
       "published": true
@@ -9329,21 +9527,21 @@
       "published": true
     },
     {
-      "cyi": 587,
-      "competition_id": 117,
-      "name": "Michigan Dance Challenge",
-      "location": "Dearborn, MI",
-      "start_date": "2026-03-26",
-      "end_date": "2026-03-28",
-      "published": true
-    },
-    {
       "cyi": 658,
       "competition_id": 122,
       "name": "Windy City Open Dancesport Competition",
       "location": "Chicago, IL",
       "start_date": "2026-03-26",
       "end_date": "2026-03-29",
+      "published": true
+    },
+    {
+      "cyi": 587,
+      "competition_id": 117,
+      "name": "Michigan Dance Challenge",
+      "location": "Dearborn, MI",
+      "start_date": "2026-03-26",
+      "end_date": "2026-03-28",
       "published": true
     },
     {
@@ -9490,6 +9688,15 @@
       "start_date": "2026-05-07",
       "end_date": "2026-05-09",
       "published": true
+    },
+    {
+      "cyi": 271,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2026-05-07",
+      "end_date": "2026-05-09",
+      "published": false
     },
     {
       "cyi": 516,
@@ -9954,15 +10161,6 @@
       "published": true
     },
     {
-      "cyi": 1290,
-      "competition_id": 153,
-      "name": "Nashville Ballroom Bash",
-      "location": "Nashville, TN",
-      "start_date": "2026-10-03",
-      "end_date": "2026-10-03",
-      "published": true
-    },
-    {
       "cyi": 1176,
       "competition_id": 86,
       "name": "Jacksonville Star Ball",
@@ -9972,12 +10170,12 @@
       "published": true
     },
     {
-      "cyi": 1041,
-      "competition_id": 30,
-      "name": "Elite Dancesport",
-      "location": "Irvine, CA",
-      "start_date": "2026-10-08",
-      "end_date": "2026-10-11",
+      "cyi": 1290,
+      "competition_id": 153,
+      "name": "Nashville Ballroom Bash",
+      "location": "Nashville, TN",
+      "start_date": "2026-10-03",
+      "end_date": "2026-10-03",
       "published": true
     },
     {
@@ -9985,6 +10183,15 @@
       "competition_id": 88,
       "name": "Chicago Harvest Moon Ball DanceSport Championships",
       "location": "Chicago, IL",
+      "start_date": "2026-10-08",
+      "end_date": "2026-10-11",
+      "published": true
+    },
+    {
+      "cyi": 1041,
+      "competition_id": 30,
+      "name": "Elite Dancesport",
+      "location": "Irvine, CA",
       "start_date": "2026-10-08",
       "end_date": "2026-10-11",
       "published": true
@@ -10144,19 +10351,19 @@
       "tracked": true
     },
     {
-      "cyi": 637,
-      "competition_id": 98,
-      "name": "Caribbean DanceSport Classic",
-      "location": "San Juan, PR",
+      "cyi": 498,
+      "competition_id": 112,
+      "name": "Kings Ball",
+      "location": "Whippany, NJ",
       "start_date": "2026-12-02",
       "end_date": "2026-12-06",
       "published": true
     },
     {
-      "cyi": 498,
-      "competition_id": 112,
-      "name": "Kings Ball",
-      "location": "Whippany, NJ",
+      "cyi": 637,
+      "competition_id": 98,
+      "name": "Caribbean DanceSport Classic",
+      "location": "San Juan, PR",
       "start_date": "2026-12-02",
       "end_date": "2026-12-06",
       "published": true
@@ -10316,19 +10523,19 @@
       "published": false
     },
     {
-      "cyi": 1550,
-      "competition_id": 43,
-      "name": "Aloha Ball",
-      "location": "Honolulu, HI",
+      "cyi": 1282,
+      "competition_id": 152,
+      "name": "St. Louis DanceSport",
+      "location": "St Louis, MO",
       "start_date": "2027-02-06",
       "end_date": "2027-02-06",
       "published": false
     },
     {
-      "cyi": 1282,
-      "competition_id": 152,
-      "name": "St. Louis DanceSport",
-      "location": "St Louis, MO",
+      "cyi": 1550,
+      "competition_id": 43,
+      "name": "Aloha Ball",
+      "location": "Honolulu, HI",
       "start_date": "2027-02-06",
       "end_date": "2027-02-06",
       "published": false
@@ -10636,6 +10843,15 @@
       "competition_id": 103,
       "name": "Northcoast Dancesport Classic",
       "location": "Cleveland, OH",
+      "start_date": "2027-05-06",
+      "end_date": "2027-05-08",
+      "published": false
+    },
+    {
+      "cyi": 272,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
       "start_date": "2027-05-06",
       "end_date": "2027-05-08",
       "published": false
@@ -11010,19 +11226,19 @@
       "published": false
     },
     {
-      "cyi": 456,
-      "competition_id": 78,
-      "name": "Galaxy Dance Festival",
-      "location": "Phoenix, AZ",
+      "cyi": 536,
+      "competition_id": 114,
+      "name": "Smoky Mountain Invitational",
+      "location": "Gatlinburg, TN",
       "start_date": "2027-09-16",
       "end_date": "2027-09-18",
       "published": false
     },
     {
-      "cyi": 536,
-      "competition_id": 114,
-      "name": "Smoky Mountain Invitational",
-      "location": "Gatlinburg, TN",
+      "cyi": 456,
+      "competition_id": 78,
+      "name": "Galaxy Dance Festival",
+      "location": "Phoenix, AZ",
       "start_date": "2027-09-16",
       "end_date": "2027-09-18",
       "published": false
@@ -11100,19 +11316,19 @@
       "published": false
     },
     {
-      "cyi": 1042,
-      "competition_id": 30,
-      "name": "Elite Dancesport",
-      "location": "Irvine, CA",
+      "cyi": 1014,
+      "competition_id": 88,
+      "name": "Chicago Harvest Moon Ball DanceSport Championships",
+      "location": "Chicago, IL",
       "start_date": "2027-10-07",
       "end_date": "2027-10-10",
       "published": false
     },
     {
-      "cyi": 1014,
-      "competition_id": 88,
-      "name": "Chicago Harvest Moon Ball DanceSport Championships",
-      "location": "Chicago, IL",
+      "cyi": 1042,
+      "competition_id": 30,
+      "name": "Elite Dancesport",
+      "location": "Irvine, CA",
       "start_date": "2027-10-07",
       "end_date": "2027-10-10",
       "published": false
@@ -11298,19 +11514,19 @@
       "published": false
     },
     {
-      "cyi": 638,
-      "competition_id": 98,
-      "name": "Caribbean DanceSport Classic",
-      "location": "San Juan, PR",
+      "cyi": 499,
+      "competition_id": 112,
+      "name": "Kings Ball",
+      "location": "Whippany, NJ",
       "start_date": "2027-12-01",
       "end_date": "2027-12-05",
       "published": false
     },
     {
-      "cyi": 499,
-      "competition_id": 112,
-      "name": "Kings Ball",
-      "location": "Whippany, NJ",
+      "cyi": 638,
+      "competition_id": 98,
+      "name": "Caribbean DanceSport Classic",
+      "location": "San Juan, PR",
       "start_date": "2027-12-01",
       "end_date": "2027-12-05",
       "published": false
@@ -11811,6 +12027,15 @@
       "published": false
     },
     {
+      "cyi": 273,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2028-05-11",
+      "end_date": "2028-05-13",
+      "published": false
+    },
+    {
       "cyi": 478,
       "competition_id": 111,
       "name": "American Star Ball Championships",
@@ -11829,19 +12054,19 @@
       "published": false
     },
     {
-      "cyi": 1138,
-      "competition_id": 146,
-      "name": "Las Vegas Classic",
-      "location": "Las Vegas, NV",
+      "cyi": 1397,
+      "competition_id": 158,
+      "name": "Go Wild Minneapolis Dancesport",
+      "location": "Minneapolis, MN",
       "start_date": "2028-05-20",
       "end_date": "2028-05-20",
       "published": false
     },
     {
-      "cyi": 1397,
-      "competition_id": 158,
-      "name": "Go Wild Minneapolis Dancesport",
-      "location": "Minneapolis, MN",
+      "cyi": 1138,
+      "competition_id": 146,
+      "name": "Las Vegas Classic",
+      "location": "Las Vegas, NV",
       "start_date": "2028-05-20",
       "end_date": "2028-05-20",
       "published": false
@@ -12198,19 +12423,19 @@
       "published": false
     },
     {
-      "cyi": 526,
-      "competition_id": 80,
-      "name": "Cleveland Dancesport",
-      "location": "Cleveland, OH",
+      "cyi": 618,
+      "competition_id": 120,
+      "name": "Ultimate Dancesport Challenge",
+      "location": "New Orleans, LA",
       "start_date": "2028-09-21",
       "end_date": "2028-09-23",
       "published": false
     },
     {
-      "cyi": 618,
-      "competition_id": 120,
-      "name": "Ultimate Dancesport Challenge",
-      "location": "New Orleans, LA",
+      "cyi": 526,
+      "competition_id": 80,
+      "name": "Cleveland Dancesport",
+      "location": "Cleveland, OH",
       "start_date": "2028-09-21",
       "end_date": "2028-09-23",
       "published": false
@@ -12243,19 +12468,19 @@
       "published": false
     },
     {
-      "cyi": 1292,
-      "competition_id": 153,
-      "name": "Nashville Ballroom Bash",
-      "location": "Nashville, TN",
+      "cyi": 1178,
+      "competition_id": 86,
+      "name": "Jacksonville Star Ball",
+      "location": "Jacksonville, FL",
       "start_date": "2028-10-07",
       "end_date": "2028-10-07",
       "published": false
     },
     {
-      "cyi": 1178,
-      "competition_id": 86,
-      "name": "Jacksonville Star Ball",
-      "location": "Jacksonville, FL",
+      "cyi": 1292,
+      "competition_id": 153,
+      "name": "Nashville Ballroom Bash",
+      "location": "Nashville, TN",
       "start_date": "2028-10-07",
       "end_date": "2028-10-07",
       "published": false
@@ -12297,21 +12522,21 @@
       "published": false
     },
     {
-      "cyi": 314,
-      "competition_id": 26,
-      "name": "Summit DanceSport",
-      "location": "Seattle, WA",
-      "start_date": "2028-10-19",
-      "end_date": "2028-10-22",
-      "published": false
-    },
-    {
       "cyi": 354,
       "competition_id": 92,
       "name": "Hotlanta The Classic",
       "location": "Atlanta, GA",
       "start_date": "2028-10-19",
       "end_date": "2028-10-21",
+      "published": false
+    },
+    {
+      "cyi": 314,
+      "competition_id": 26,
+      "name": "Summit DanceSport",
+      "location": "Seattle, WA",
+      "start_date": "2028-10-19",
+      "end_date": "2028-10-22",
       "published": false
     },
     {
@@ -12468,19 +12693,19 @@
       "published": false
     },
     {
-      "cyi": 1375,
-      "competition_id": 95,
-      "name": "Houston Star Ball",
-      "location": "Houston, TX",
+      "cyi": 1561,
+      "competition_id": 25,
+      "name": "The Winter Solstice Dancesport Challenge",
+      "location": "Fort Wayne, IN",
       "start_date": "2028-12-02",
       "end_date": "2028-12-02",
       "published": false
     },
     {
-      "cyi": 1561,
-      "competition_id": 25,
-      "name": "The Winter Solstice Dancesport Challenge",
-      "location": "Fort Wayne, IN",
+      "cyi": 1375,
+      "competition_id": 95,
+      "name": "Houston Star Ball",
+      "location": "Houston, TX",
       "start_date": "2028-12-02",
       "end_date": "2028-12-02",
       "published": false
@@ -12558,19 +12783,19 @@
       "published": false
     },
     {
-      "cyi": 2846,
-      "competition_id": 160,
-      "name": "Boston Dancesport Cup",
-      "location": "Boston, MA",
+      "cyi": 2826,
+      "competition_id": 155,
+      "name": "California Chic Classic",
+      "location": "Newport Beach, CA",
       "start_date": "2029-01-20",
       "end_date": "2029-01-20",
       "published": false
     },
     {
-      "cyi": 2826,
-      "competition_id": 155,
-      "name": "California Chic Classic",
-      "location": "Newport Beach, CA",
+      "cyi": 2846,
+      "competition_id": 160,
+      "name": "Boston Dancesport Cup",
+      "location": "Boston, MA",
       "start_date": "2029-01-20",
       "end_date": "2029-01-20",
       "published": false
@@ -12657,19 +12882,19 @@
       "published": false
     },
     {
-      "cyi": 2832,
-      "competition_id": 129,
-      "name": "Florida Star Ball",
-      "location": "Tampa, FL",
+      "cyi": 2845,
+      "competition_id": 118,
+      "name": "Boston Tea Party Dancesport Championships",
+      "location": "Boston, MA",
       "start_date": "2029-02-15",
       "end_date": "2029-02-18",
       "published": false
     },
     {
-      "cyi": 2845,
-      "competition_id": 118,
-      "name": "Boston Tea Party Dancesport Championships",
-      "location": "Boston, MA",
+      "cyi": 2832,
+      "competition_id": 129,
+      "name": "Florida Star Ball",
+      "location": "Tampa, FL",
       "start_date": "2029-02-15",
       "end_date": "2029-02-18",
       "published": false
@@ -12936,10 +13161,19 @@
       "published": false
     },
     {
-      "cyi": 1681,
-      "competition_id": 103,
-      "name": "Northcoast Dancesport Classic",
-      "location": "Cleveland, OH",
+      "cyi": 1820,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2029-05-10",
+      "end_date": "2029-05-12",
+      "published": false
+    },
+    {
+      "cyi": 1806,
+      "competition_id": 113,
+      "name": "Texas Challenge",
+      "location": "Houston, TX",
       "start_date": "2029-05-10",
       "end_date": "2029-05-12",
       "published": false
@@ -12954,10 +13188,10 @@
       "published": false
     },
     {
-      "cyi": 1806,
-      "competition_id": 113,
-      "name": "Texas Challenge",
-      "location": "Houston, TX",
+      "cyi": 1681,
+      "competition_id": 103,
+      "name": "Northcoast Dancesport Classic",
+      "location": "Cleveland, OH",
       "start_date": "2029-05-10",
       "end_date": "2029-05-12",
       "published": false
@@ -12981,19 +13215,19 @@
       "published": false
     },
     {
-      "cyi": 1752,
-      "competition_id": 158,
-      "name": "Go Wild Minneapolis Dancesport",
-      "location": "Minneapolis, MN",
+      "cyi": 2868,
+      "competition_id": 146,
+      "name": "Las Vegas Classic",
+      "location": "Las Vegas, NV",
       "start_date": "2029-05-19",
       "end_date": "2029-05-19",
       "published": false
     },
     {
-      "cyi": 2868,
-      "competition_id": 146,
-      "name": "Las Vegas Classic",
-      "location": "Las Vegas, NV",
+      "cyi": 1752,
+      "competition_id": 158,
+      "name": "Go Wild Minneapolis Dancesport",
+      "location": "Minneapolis, MN",
       "start_date": "2029-05-19",
       "end_date": "2029-05-19",
       "published": false
@@ -13071,19 +13305,19 @@
       "published": false
     },
     {
-      "cyi": 1690,
-      "competition_id": 20,
-      "name": "Prestige DanceSport",
-      "location": "Detroit, MI",
+      "cyi": 1821,
+      "competition_id": 22,
+      "name": "Chicago Crystal Ball",
+      "location": "Naperville, IL",
       "start_date": "2029-06-07",
       "end_date": "2029-06-10",
       "published": false
     },
     {
-      "cyi": 1821,
-      "competition_id": 22,
-      "name": "Chicago Crystal Ball",
-      "location": "Naperville, IL",
+      "cyi": 1690,
+      "competition_id": 20,
+      "name": "Prestige DanceSport",
+      "location": "Detroit, MI",
       "start_date": "2029-06-07",
       "end_date": "2029-06-10",
       "published": false
@@ -13449,21 +13683,21 @@
       "published": false
     },
     {
-      "cyi": 2912,
-      "competition_id": 92,
-      "name": "Hotlanta The Classic",
-      "location": "Atlanta, GA",
-      "start_date": "2029-10-18",
-      "end_date": "2029-10-20",
-      "published": false
-    },
-    {
       "cyi": 1685,
       "competition_id": 105,
       "name": "San Francisco Autumn Dance Classic",
       "location": "Burlingame, CA",
       "start_date": "2029-10-18",
       "end_date": "2029-10-21",
+      "published": false
+    },
+    {
+      "cyi": 2912,
+      "competition_id": 92,
+      "name": "Hotlanta The Classic",
+      "location": "Atlanta, GA",
+      "start_date": "2029-10-18",
+      "end_date": "2029-10-20",
       "published": false
     },
     {
@@ -13503,19 +13737,19 @@
       "published": false
     },
     {
-      "cyi": 2870,
-      "competition_id": 96,
-      "name": "Paragon Open DanceSport Championships",
-      "location": "Stamford, CT",
+      "cyi": 2842,
+      "competition_id": 26,
+      "name": "Summit DanceSport",
+      "location": "Seattle, WA",
       "start_date": "2029-10-25",
       "end_date": "2029-10-28",
       "published": false
     },
     {
-      "cyi": 2842,
-      "competition_id": 26,
-      "name": "Summit DanceSport",
-      "location": "Seattle, WA",
+      "cyi": 2870,
+      "competition_id": 96,
+      "name": "Paragon Open DanceSport Championships",
+      "location": "Stamford, CT",
       "start_date": "2029-10-25",
       "end_date": "2029-10-28",
       "published": false
@@ -13755,21 +13989,21 @@
       "published": false
     },
     {
-      "cyi": 2965,
-      "competition_id": 102,
-      "name": "Maryland Dancesport",
-      "location": "Baltimore, MD",
-      "start_date": "2030-01-31",
-      "end_date": "2030-02-03",
-      "published": false
-    },
-    {
       "cyi": 2967,
       "competition_id": 40,
       "name": "Utah DanceSport Challenge",
       "location": "Orem, UT",
       "start_date": "2030-01-31",
       "end_date": "2030-02-02",
+      "published": false
+    },
+    {
+      "cyi": 2965,
+      "competition_id": 102,
+      "name": "Maryland Dancesport",
+      "location": "Baltimore, MD",
+      "start_date": "2030-01-31",
+      "end_date": "2030-02-03",
       "published": false
     },
     {
@@ -14088,19 +14322,19 @@
       "published": false
     },
     {
-      "cyi": 2922,
-      "competition_id": 29,
-      "name": "Pacific Grand Ball",
-      "location": "Seattle, WA",
-      "start_date": "2030-05-09",
-      "end_date": "2030-05-12",
-      "published": false
-    },
-    {
       "cyi": 2833,
       "competition_id": 113,
       "name": "Texas Challenge",
       "location": "Houston, TX",
+      "start_date": "2030-05-09",
+      "end_date": "2030-05-11",
+      "published": false
+    },
+    {
+      "cyi": 4072,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
       "start_date": "2030-05-09",
       "end_date": "2030-05-11",
       "published": false
@@ -14112,6 +14346,15 @@
       "location": "Cleveland, OH",
       "start_date": "2030-05-09",
       "end_date": "2030-05-11",
+      "published": false
+    },
+    {
+      "cyi": 2922,
+      "competition_id": 29,
+      "name": "Pacific Grand Ball",
+      "location": "Seattle, WA",
+      "start_date": "2030-05-09",
+      "end_date": "2030-05-12",
       "published": false
     },
     {
@@ -14133,19 +14376,19 @@
       "published": false
     },
     {
-      "cyi": 2856,
-      "competition_id": 158,
-      "name": "Go Wild Minneapolis Dancesport",
-      "location": "Minneapolis, MN",
+      "cyi": 2869,
+      "competition_id": 146,
+      "name": "Las Vegas Classic",
+      "location": "Las Vegas, NV",
       "start_date": "2030-05-18",
       "end_date": "2030-05-18",
       "published": false
     },
     {
-      "cyi": 2869,
-      "competition_id": 146,
-      "name": "Las Vegas Classic",
-      "location": "Las Vegas, NV",
+      "cyi": 2856,
+      "competition_id": 158,
+      "name": "Go Wild Minneapolis Dancesport",
+      "location": "Minneapolis, MN",
       "start_date": "2030-05-18",
       "end_date": "2030-05-18",
       "published": false
@@ -14223,19 +14466,19 @@
       "published": false
     },
     {
-      "cyi": 4095,
-      "competition_id": 22,
-      "name": "Chicago Crystal Ball",
-      "location": "Naperville, IL",
+      "cyi": 2976,
+      "competition_id": 20,
+      "name": "Prestige DanceSport",
+      "location": "Detroit, MI",
       "start_date": "2030-06-06",
       "end_date": "2030-06-09",
       "published": false
     },
     {
-      "cyi": 2976,
-      "competition_id": 20,
-      "name": "Prestige DanceSport",
-      "location": "Detroit, MI",
+      "cyi": 4095,
+      "competition_id": 22,
+      "name": "Chicago Crystal Ball",
+      "location": "Naperville, IL",
       "start_date": "2030-06-06",
       "end_date": "2030-06-09",
       "published": false
@@ -14484,15 +14727,6 @@
       "published": false
     },
     {
-      "cyi": 2931,
-      "competition_id": 80,
-      "name": "Cleveland Dancesport",
-      "location": "Cleveland, OH",
-      "start_date": "2030-09-19",
-      "end_date": "2030-09-21",
-      "published": false
-    },
-    {
       "cyi": 2866,
       "competition_id": 114,
       "name": "Smoky Mountain Invitational",
@@ -14506,6 +14740,15 @@
       "competition_id": 120,
       "name": "Ultimate Dancesport Challenge",
       "location": "New Orleans, LA",
+      "start_date": "2030-09-19",
+      "end_date": "2030-09-21",
+      "published": false
+    },
+    {
+      "cyi": 2931,
+      "competition_id": 80,
+      "name": "Cleveland Dancesport",
+      "location": "Cleveland, OH",
       "start_date": "2030-09-19",
       "end_date": "2030-09-21",
       "published": false
@@ -14565,19 +14808,19 @@
       "published": false
     },
     {
-      "cyi": 4031,
-      "competition_id": 88,
-      "name": "Chicago Harvest Moon Ball DanceSport Championships",
-      "location": "Chicago, IL",
+      "cyi": 2908,
+      "competition_id": 30,
+      "name": "Elite Dancesport",
+      "location": "Irvine, CA",
       "start_date": "2030-10-10",
       "end_date": "2030-10-13",
       "published": false
     },
     {
-      "cyi": 2908,
-      "competition_id": 30,
-      "name": "Elite Dancesport",
-      "location": "Irvine, CA",
+      "cyi": 4031,
+      "competition_id": 88,
+      "name": "Chicago Harvest Moon Ball DanceSport Championships",
+      "location": "Chicago, IL",
       "start_date": "2030-10-10",
       "end_date": "2030-10-13",
       "published": false
@@ -14601,15 +14844,6 @@
       "published": false
     },
     {
-      "cyi": 6219,
-      "competition_id": 105,
-      "name": "San Francisco Autumn Dance Classic",
-      "location": "Burlingame, CA",
-      "start_date": "2030-10-17",
-      "end_date": "2030-10-20",
-      "published": false
-    },
-    {
       "cyi": 2913,
       "competition_id": 92,
       "name": "Hotlanta The Classic",
@@ -14619,12 +14853,12 @@
       "published": false
     },
     {
-      "cyi": 2928,
-      "competition_id": 87,
-      "name": "Pennsylvania DanceSport Challenge",
-      "location": "Lancaster, PA",
-      "start_date": "2030-10-19",
-      "end_date": "2030-10-19",
+      "cyi": 6219,
+      "competition_id": 105,
+      "name": "San Francisco Autumn Dance Classic",
+      "location": "Burlingame, CA",
+      "start_date": "2030-10-17",
+      "end_date": "2030-10-20",
       "published": false
     },
     {
@@ -14632,6 +14866,15 @@
       "competition_id": 94,
       "name": "Charleston Dance Classic",
       "location": "Charleston, SC",
+      "start_date": "2030-10-19",
+      "end_date": "2030-10-19",
+      "published": false
+    },
+    {
+      "cyi": 2928,
+      "competition_id": 87,
+      "name": "Pennsylvania DanceSport Challenge",
+      "location": "Lancaster, PA",
       "start_date": "2030-10-19",
       "end_date": "2030-10-19",
       "published": false
@@ -14844,15 +15087,6 @@
       "published": false
     },
     {
-      "cyi": 4080,
-      "competition_id": 160,
-      "name": "Boston Dancesport Cup",
-      "location": "Boston, MA",
-      "start_date": "2031-01-18",
-      "end_date": "2031-01-18",
-      "published": false
-    },
-    {
       "cyi": 2991,
       "competition_id": 38,
       "name": "Colorado Winter Classic",
@@ -14866,6 +15100,15 @@
       "competition_id": 155,
       "name": "California Chic Classic",
       "location": "Newport Beach, CA",
+      "start_date": "2031-01-18",
+      "end_date": "2031-01-18",
+      "published": false
+    },
+    {
+      "cyi": 4080,
+      "competition_id": 160,
+      "name": "Boston Dancesport Cup",
+      "location": "Boston, MA",
       "start_date": "2031-01-18",
       "end_date": "2031-01-18",
       "published": false
@@ -14907,15 +15150,6 @@
       "published": false
     },
     {
-      "cyi": 4085,
-      "competition_id": 40,
-      "name": "Utah DanceSport Challenge",
-      "location": "Orem, UT",
-      "start_date": "2031-01-30",
-      "end_date": "2031-02-01",
-      "published": false
-    },
-    {
       "cyi": 4157,
       "competition_id": 102,
       "name": "Maryland Dancesport",
@@ -14925,11 +15159,11 @@
       "published": false
     },
     {
-      "cyi": 6228,
-      "competition_id": 43,
-      "name": "Aloha Ball",
-      "location": "Honolulu, HI",
-      "start_date": "2031-02-01",
+      "cyi": 4085,
+      "competition_id": 40,
+      "name": "Utah DanceSport Challenge",
+      "location": "Orem, UT",
+      "start_date": "2031-01-30",
       "end_date": "2031-02-01",
       "published": false
     },
@@ -14938,6 +15172,15 @@
       "competition_id": 152,
       "name": "St. Louis DanceSport",
       "location": "St Louis, MO",
+      "start_date": "2031-02-01",
+      "end_date": "2031-02-01",
+      "published": false
+    },
+    {
+      "cyi": 6228,
+      "competition_id": 43,
+      "name": "Aloha Ball",
+      "location": "Honolulu, HI",
       "start_date": "2031-02-01",
       "end_date": "2031-02-01",
       "published": false
@@ -15024,19 +15267,19 @@
       "published": false
     },
     {
-      "cyi": 2974,
-      "competition_id": 116,
-      "name": "Gateway DanceSport Championships",
-      "location": "St Louis, MO",
+      "cyi": 3014,
+      "competition_id": 104,
+      "name": "First Coast Classic Dancesport Championships",
+      "location": "St Augustine, FL",
       "start_date": "2031-03-05",
       "end_date": "2031-03-08",
       "published": false
     },
     {
-      "cyi": 3014,
-      "competition_id": 104,
-      "name": "First Coast Classic Dancesport Championships",
-      "location": "St Augustine, FL",
+      "cyi": 2974,
+      "competition_id": 116,
+      "name": "Gateway DanceSport Championships",
+      "location": "St Louis, MO",
       "start_date": "2031-03-05",
       "end_date": "2031-03-08",
       "published": false
@@ -15123,19 +15366,19 @@
       "published": false
     },
     {
-      "cyi": 4071,
-      "competition_id": 55,
-      "name": "The Ball at the San Francisco Open Dancesport Championships",
-      "location": "Burlingame, CA",
+      "cyi": 4075,
+      "competition_id": 21,
+      "name": "Indianapolis Open Dancesport Competition",
+      "location": "Indianapolis, IN",
       "start_date": "2031-04-03",
       "end_date": "2031-04-06",
       "published": false
     },
     {
-      "cyi": 4075,
-      "competition_id": 21,
-      "name": "Indianapolis Open Dancesport Competition",
-      "location": "Indianapolis, IN",
+      "cyi": 4071,
+      "competition_id": 55,
+      "name": "The Ball at the San Francisco Open Dancesport Championships",
+      "location": "Burlingame, CA",
       "start_date": "2031-04-03",
       "end_date": "2031-04-06",
       "published": false
@@ -15195,19 +15438,19 @@
       "published": false
     },
     {
-      "cyi": 8261,
-      "competition_id": 161,
-      "name": "Patriot Dance Festival",
-      "location": "Boston, MA",
+      "cyi": 4120,
+      "competition_id": 56,
+      "name": "Dance Stars Festival",
+      "location": "San Jose, CA",
       "start_date": "2031-04-26",
       "end_date": "2031-04-26",
       "published": false
     },
     {
-      "cyi": 4120,
-      "competition_id": 56,
-      "name": "Dance Stars Festival",
-      "location": "San Jose, CA",
+      "cyi": 8261,
+      "competition_id": 161,
+      "name": "Patriot Dance Festival",
+      "location": "Boston, MA",
       "start_date": "2031-04-26",
       "end_date": "2031-04-26",
       "published": false
@@ -15240,6 +15483,15 @@
       "published": false
     },
     {
+      "cyi": 4090,
+      "competition_id": 113,
+      "name": "Texas Challenge",
+      "location": "Houston, TX",
+      "start_date": "2031-05-08",
+      "end_date": "2031-05-10",
+      "published": false
+    },
+    {
       "cyi": 7241,
       "competition_id": 29,
       "name": "Pacific Grand Ball",
@@ -15249,10 +15501,10 @@
       "published": false
     },
     {
-      "cyi": 4090,
-      "competition_id": 113,
-      "name": "Texas Challenge",
-      "location": "Houston, TX",
+      "cyi": 5187,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
       "start_date": "2031-05-08",
       "end_date": "2031-05-10",
       "published": false
@@ -15267,15 +15519,6 @@
       "published": false
     },
     {
-      "cyi": 4086,
-      "competition_id": 115,
-      "name": "Crown Jewel of Dancesport",
-      "location": "Naples, FL",
-      "start_date": "2031-05-15",
-      "end_date": "2031-05-18",
-      "published": false
-    },
-    {
       "cyi": 2990,
       "competition_id": 111,
       "name": "American Star Ball Championships",
@@ -15285,12 +15528,12 @@
       "published": false
     },
     {
-      "cyi": 4049,
-      "competition_id": 158,
-      "name": "Go Wild Minneapolis Dancesport",
-      "location": "Minneapolis, MN",
-      "start_date": "2031-05-17",
-      "end_date": "2031-05-17",
+      "cyi": 4086,
+      "competition_id": 115,
+      "name": "Crown Jewel of Dancesport",
+      "location": "Naples, FL",
+      "start_date": "2031-05-15",
+      "end_date": "2031-05-18",
       "published": false
     },
     {
@@ -15298,6 +15541,15 @@
       "competition_id": 146,
       "name": "Las Vegas Classic",
       "location": "Las Vegas, NV",
+      "start_date": "2031-05-17",
+      "end_date": "2031-05-17",
+      "published": false
+    },
+    {
+      "cyi": 4049,
+      "competition_id": 158,
+      "name": "Go Wild Minneapolis Dancesport",
+      "location": "Minneapolis, MN",
       "start_date": "2031-05-17",
       "end_date": "2031-05-17",
       "published": false
@@ -15573,21 +15825,21 @@
       "published": false
     },
     {
-      "cyi": 3015,
-      "competition_id": 73,
-      "name": "CBC DanceSport",
-      "location": "Columbus, OH",
-      "start_date": "2031-08-14",
-      "end_date": "2031-08-16",
-      "published": false
-    },
-    {
       "cyi": 3020,
       "competition_id": 72,
       "name": "Boca Ballroom DanceSport Competition",
       "location": "Fort Lauderdale, FL",
       "start_date": "2031-08-14",
       "end_date": "2031-08-17",
+      "published": false
+    },
+    {
+      "cyi": 3015,
+      "competition_id": 73,
+      "name": "CBC DanceSport",
+      "location": "Columbus, OH",
+      "start_date": "2031-08-14",
+      "end_date": "2031-08-16",
       "published": false
     },
     {
@@ -15627,6 +15879,15 @@
       "published": false
     },
     {
+      "cyi": 4134,
+      "competition_id": 120,
+      "name": "Ultimate Dancesport Challenge",
+      "location": "New Orleans, LA",
+      "start_date": "2031-09-18",
+      "end_date": "2031-09-20",
+      "published": false
+    },
+    {
       "cyi": 4076,
       "competition_id": 80,
       "name": "Cleveland Dancesport",
@@ -15640,15 +15901,6 @@
       "competition_id": 114,
       "name": "Smoky Mountain Invitational",
       "location": "Gatlinburg, TN",
-      "start_date": "2031-09-18",
-      "end_date": "2031-09-20",
-      "published": false
-    },
-    {
-      "cyi": 4134,
-      "competition_id": 120,
-      "name": "Ultimate Dancesport Challenge",
-      "location": "New Orleans, LA",
       "start_date": "2031-09-18",
       "end_date": "2031-09-20",
       "published": false
@@ -16392,6 +16644,15 @@
       "published": false
     },
     {
+      "cyi": 9416,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2032-05-06",
+      "end_date": "2032-05-08",
+      "published": false
+    },
+    {
       "cyi": 9370,
       "competition_id": 29,
       "name": "Pacific Grand Ball",
@@ -16770,19 +17031,19 @@
       "published": false
     },
     {
-      "cyi": 5194,
-      "competition_id": 114,
-      "name": "Smoky Mountain Invitational",
-      "location": "Gatlinburg, TN",
+      "cyi": 9283,
+      "competition_id": 78,
+      "name": "Galaxy Dance Festival",
+      "location": "Phoenix, AZ",
       "start_date": "2032-09-16",
       "end_date": "2032-09-18",
       "published": false
     },
     {
-      "cyi": 9283,
-      "competition_id": 78,
-      "name": "Galaxy Dance Festival",
-      "location": "Phoenix, AZ",
+      "cyi": 5194,
+      "competition_id": 114,
+      "name": "Smoky Mountain Invitational",
+      "location": "Gatlinburg, TN",
       "start_date": "2032-09-16",
       "end_date": "2032-09-18",
       "published": false
@@ -16995,19 +17256,19 @@
       "published": false
     },
     {
-      "cyi": 5205,
-      "competition_id": 132,
-      "name": "Commonwealth Classic",
-      "location": "Burlington, MA",
+      "cyi": 5201,
+      "competition_id": 119,
+      "name": "Dallas Dancesport Classic",
+      "location": "Dallas, TX",
       "start_date": "2032-11-05",
       "end_date": "2032-11-07",
       "published": false
     },
     {
-      "cyi": 5201,
-      "competition_id": 119,
-      "name": "Dallas Dancesport Classic",
-      "location": "Dallas, TX",
+      "cyi": 5205,
+      "competition_id": 132,
+      "name": "Commonwealth Classic",
+      "location": "Burlington, MA",
       "start_date": "2032-11-05",
       "end_date": "2032-11-07",
       "published": false
@@ -17481,19 +17742,19 @@
       "published": false
     },
     {
-      "cyi": 7252,
-      "competition_id": 108,
-      "name": "Miami Vibe Dancesport Competition",
-      "location": "Miami Beach, FL",
+      "cyi": 9479,
+      "competition_id": 9,
+      "name": "Wisconsin State Dance Championships",
+      "location": "Milwaukee, WI",
       "start_date": "2033-04-20",
       "end_date": "2033-04-24",
       "published": false
     },
     {
-      "cyi": 9479,
-      "competition_id": 9,
-      "name": "Wisconsin State Dance Championships",
-      "location": "Milwaukee, WI",
+      "cyi": 7252,
+      "competition_id": 108,
+      "name": "Miami Vibe Dancesport Competition",
+      "location": "Miami Beach, FL",
       "start_date": "2033-04-20",
       "end_date": "2033-04-24",
       "published": false
@@ -17544,6 +17805,24 @@
       "published": false
     },
     {
+      "cyi": 9883,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2033-05-05",
+      "end_date": "2033-05-07",
+      "published": false
+    },
+    {
+      "cyi": 9270,
+      "competition_id": 113,
+      "name": "Texas Challenge",
+      "location": "Houston, TX",
+      "start_date": "2033-05-05",
+      "end_date": "2033-05-07",
+      "published": false
+    },
+    {
       "cyi": 9289,
       "competition_id": 103,
       "name": "Northcoast Dancesport Classic",
@@ -17562,21 +17841,21 @@
       "published": false
     },
     {
-      "cyi": 9270,
-      "competition_id": 113,
-      "name": "Texas Challenge",
-      "location": "Houston, TX",
-      "start_date": "2033-05-05",
-      "end_date": "2033-05-07",
-      "published": false
-    },
-    {
       "cyi": 9521,
       "competition_id": 159,
       "name": "Royal Dancesport Challenge",
       "location": "Uniondale, NY",
       "start_date": "2033-05-07",
       "end_date": "2033-05-07",
+      "published": false
+    },
+    {
+      "cyi": 9882,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2033-05-12",
+      "end_date": "2033-05-14",
       "published": false
     },
     {
@@ -17598,19 +17877,19 @@
       "published": false
     },
     {
-      "cyi": 9413,
-      "competition_id": 146,
-      "name": "Las Vegas Classic",
-      "location": "Las Vegas, NV",
+      "cyi": 9365,
+      "competition_id": 158,
+      "name": "Go Wild Minneapolis Dancesport",
+      "location": "Minneapolis, MN",
       "start_date": "2033-05-21",
       "end_date": "2033-05-21",
       "published": false
     },
     {
-      "cyi": 9365,
-      "competition_id": 158,
-      "name": "Go Wild Minneapolis Dancesport",
-      "location": "Minneapolis, MN",
+      "cyi": 9413,
+      "competition_id": 146,
+      "name": "Las Vegas Classic",
+      "location": "Las Vegas, NV",
       "start_date": "2033-05-21",
       "end_date": "2033-05-21",
       "published": false
@@ -17670,19 +17949,19 @@
       "published": false
     },
     {
-      "cyi": 9400,
-      "competition_id": 168,
-      "name": "All Star Dance Challenge",
-      "location": "San Jose, CA",
+      "cyi": 9345,
+      "competition_id": 163,
+      "name": "Three Diamond Classic",
+      "location": "Pittsburgh, PA",
       "start_date": "2033-06-04",
       "end_date": "2033-06-04",
       "published": false
     },
     {
-      "cyi": 9345,
-      "competition_id": 163,
-      "name": "Three Diamond Classic",
-      "location": "Pittsburgh, PA",
+      "cyi": 9400,
+      "competition_id": 168,
+      "name": "All Star Dance Challenge",
+      "location": "San Jose, CA",
       "start_date": "2033-06-04",
       "end_date": "2033-06-04",
       "published": false
@@ -18318,19 +18597,19 @@
       "published": false
     },
     {
-      "cyi": 9543,
-      "competition_id": 155,
-      "name": "California Chic Classic",
-      "location": "Newport Beach, CA",
+      "cyi": 9580,
+      "competition_id": 160,
+      "name": "Boston Dancesport Cup",
+      "location": "Boston, MA",
       "start_date": "2034-01-21",
       "end_date": "2034-01-21",
       "published": false
     },
     {
-      "cyi": 9580,
-      "competition_id": 160,
-      "name": "Boston Dancesport Cup",
-      "location": "Boston, MA",
+      "cyi": 9543,
+      "competition_id": 155,
+      "name": "California Chic Classic",
+      "location": "Newport Beach, CA",
       "start_date": "2034-01-21",
       "end_date": "2034-01-21",
       "published": false
@@ -18372,21 +18651,21 @@
       "published": false
     },
     {
-      "cyi": 9727,
-      "competition_id": 40,
-      "name": "Utah DanceSport Challenge",
-      "location": "Orem, UT",
-      "start_date": "2034-02-02",
-      "end_date": "2034-02-04",
-      "published": false
-    },
-    {
       "cyi": 9710,
       "competition_id": 102,
       "name": "Maryland Dancesport",
       "location": "Baltimore, MD",
       "start_date": "2034-02-02",
       "end_date": "2034-02-05",
+      "published": false
+    },
+    {
+      "cyi": 9727,
+      "competition_id": 40,
+      "name": "Utah DanceSport Challenge",
+      "location": "Orem, UT",
+      "start_date": "2034-02-02",
+      "end_date": "2034-02-04",
       "published": false
     },
     {
@@ -18687,6 +18966,15 @@
       "published": false
     },
     {
+      "cyi": 9884,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2034-05-04",
+      "end_date": "2034-05-06",
+      "published": false
+    },
+    {
       "cyi": 9614,
       "competition_id": 107,
       "name": "Washington D.C. Open Dancesport Competition",
@@ -18840,19 +19128,19 @@
       "published": false
     },
     {
-      "cyi": 9592,
-      "competition_id": 20,
-      "name": "Prestige DanceSport",
-      "location": "Detroit, MI",
+      "cyi": 9507,
+      "competition_id": 22,
+      "name": "Chicago Crystal Ball",
+      "location": "Naperville, IL",
       "start_date": "2034-06-08",
       "end_date": "2034-06-11",
       "published": false
     },
     {
-      "cyi": 9507,
-      "competition_id": 22,
-      "name": "Chicago Crystal Ball",
-      "location": "Naperville, IL",
+      "cyi": 9592,
+      "competition_id": 20,
+      "name": "Prestige DanceSport",
+      "location": "Detroit, MI",
       "start_date": "2034-06-08",
       "end_date": "2034-06-11",
       "published": false
@@ -19029,21 +19317,21 @@
       "published": false
     },
     {
-      "cyi": 9547,
-      "competition_id": 73,
-      "name": "CBC DanceSport",
-      "location": "Columbus, OH",
-      "start_date": "2034-08-17",
-      "end_date": "2034-08-19",
-      "published": false
-    },
-    {
       "cyi": 9461,
       "competition_id": 72,
       "name": "Boca Ballroom DanceSport Competition",
       "location": "Fort Lauderdale, FL",
       "start_date": "2034-08-17",
       "end_date": "2034-08-20",
+      "published": false
+    },
+    {
+      "cyi": 9547,
+      "competition_id": 73,
+      "name": "CBC DanceSport",
+      "location": "Columbus, OH",
+      "start_date": "2034-08-17",
+      "end_date": "2034-08-19",
       "published": false
     },
     {
@@ -19236,19 +19524,19 @@
       "published": false
     },
     {
-      "cyi": 9576,
-      "competition_id": 93,
-      "name": "Icon DanceSport",
-      "location": "Columbus, OH",
+      "cyi": 9489,
+      "competition_id": 87,
+      "name": "Pennsylvania DanceSport Challenge",
+      "location": "Lancaster, PA",
       "start_date": "2034-10-21",
       "end_date": "2034-10-21",
       "published": false
     },
     {
-      "cyi": 9489,
-      "competition_id": 87,
-      "name": "Pennsylvania DanceSport Challenge",
-      "location": "Lancaster, PA",
+      "cyi": 9576,
+      "competition_id": 93,
+      "name": "Icon DanceSport",
+      "location": "Columbus, OH",
       "start_date": "2034-10-21",
       "end_date": "2034-10-21",
       "published": false
@@ -19272,19 +19560,19 @@
       "published": false
     },
     {
-      "cyi": 9606,
-      "competition_id": 96,
-      "name": "Paragon Open DanceSport Championships",
-      "location": "Stamford, CT",
+      "cyi": 9560,
+      "competition_id": 26,
+      "name": "Summit DanceSport",
+      "location": "Seattle, WA",
       "start_date": "2034-10-26",
       "end_date": "2034-10-29",
       "published": false
     },
     {
-      "cyi": 9560,
-      "competition_id": 26,
-      "name": "Summit DanceSport",
-      "location": "Seattle, WA",
+      "cyi": 9606,
+      "competition_id": 96,
+      "name": "Paragon Open DanceSport Championships",
+      "location": "Stamford, CT",
       "start_date": "2034-10-26",
       "end_date": "2034-10-29",
       "published": false
@@ -19470,7 +19758,7 @@
       "published": false
     },
     {
-      "cyi": 9805,
+      "cyi": 9803,
       "competition_id": 155,
       "name": "California Chic Classic",
       "location": "Newport Beach, CA",
@@ -19479,7 +19767,7 @@
       "published": false
     },
     {
-      "cyi": 9803,
+      "cyi": 9805,
       "competition_id": 155,
       "name": "California Chic Classic",
       "location": "Newport Beach, CA",
@@ -19533,19 +19821,19 @@
       "published": false
     },
     {
-      "cyi": 9707,
-      "competition_id": 152,
-      "name": "St. Louis DanceSport",
-      "location": "St Louis, MO",
+      "cyi": 9736,
+      "competition_id": 43,
+      "name": "Aloha Ball",
+      "location": "Honolulu, HI",
       "start_date": "2035-02-03",
       "end_date": "2035-02-03",
       "published": false
     },
     {
-      "cyi": 9736,
-      "competition_id": 43,
-      "name": "Aloha Ball",
-      "location": "Honolulu, HI",
+      "cyi": 9707,
+      "competition_id": 152,
+      "name": "St. Louis DanceSport",
+      "location": "St Louis, MO",
       "start_date": "2035-02-03",
       "end_date": "2035-02-03",
       "published": false
@@ -19870,6 +20158,15 @@
       "competition_id": 103,
       "name": "Northcoast Dancesport Classic",
       "location": "Cleveland, OH",
+      "start_date": "2035-05-10",
+      "end_date": "2035-05-12",
+      "published": false
+    },
+    {
+      "cyi": 9885,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
       "start_date": "2035-05-10",
       "end_date": "2035-05-12",
       "published": false
@@ -20343,19 +20640,19 @@
       "published": false
     },
     {
-      "cyi": 9686,
-      "competition_id": 91,
-      "name": "Phoenix Fall Festival",
-      "location": "Phoenix, AZ",
+      "cyi": 9693,
+      "competition_id": 90,
+      "name": "Naples Star Ball",
+      "location": "Naples, FL",
       "start_date": "2035-10-13",
       "end_date": "2035-10-13",
       "published": false
     },
     {
-      "cyi": 9693,
-      "competition_id": 90,
-      "name": "Naples Star Ball",
-      "location": "Naples, FL",
+      "cyi": 9686,
+      "competition_id": 91,
+      "name": "Phoenix Fall Festival",
+      "location": "Phoenix, AZ",
       "start_date": "2035-10-13",
       "end_date": "2035-10-13",
       "published": false
@@ -20415,19 +20712,19 @@
       "published": false
     },
     {
-      "cyi": 9681,
-      "competition_id": 96,
-      "name": "Paragon Open DanceSport Championships",
-      "location": "Stamford, CT",
+      "cyi": 9657,
+      "competition_id": 26,
+      "name": "Summit DanceSport",
+      "location": "Seattle, WA",
       "start_date": "2035-10-25",
       "end_date": "2035-10-28",
       "published": false
     },
     {
-      "cyi": 9657,
-      "competition_id": 26,
-      "name": "Summit DanceSport",
-      "location": "Seattle, WA",
+      "cyi": 9681,
+      "competition_id": 96,
+      "name": "Paragon Open DanceSport Championships",
+      "location": "Stamford, CT",
       "start_date": "2035-10-25",
       "end_date": "2035-10-28",
       "published": false
@@ -20604,10 +20901,10 @@
       "published": false
     },
     {
-      "cyi": 9804,
-      "competition_id": 155,
-      "name": "California Chic Classic",
-      "location": "Newport Beach, CA",
+      "cyi": 9726,
+      "competition_id": 160,
+      "name": "Boston Dancesport Cup",
+      "location": "Boston, MA",
       "start_date": "2036-01-19",
       "end_date": "2036-01-19",
       "published": false
@@ -20622,10 +20919,10 @@
       "published": false
     },
     {
-      "cyi": 9726,
-      "competition_id": 160,
-      "name": "Boston Dancesport Cup",
-      "location": "Boston, MA",
+      "cyi": 9804,
+      "competition_id": 155,
+      "name": "California Chic Classic",
+      "location": "Newport Beach, CA",
       "start_date": "2036-01-19",
       "end_date": "2036-01-19",
       "published": false
@@ -20685,19 +20982,19 @@
       "published": false
     },
     {
-      "cyi": 9708,
-      "competition_id": 152,
-      "name": "St. Louis DanceSport",
-      "location": "St Louis, MO",
+      "cyi": 9737,
+      "competition_id": 43,
+      "name": "Aloha Ball",
+      "location": "Honolulu, HI",
       "start_date": "2036-02-02",
       "end_date": "2036-02-02",
       "published": false
     },
     {
-      "cyi": 9737,
-      "competition_id": 43,
-      "name": "Aloha Ball",
-      "location": "Honolulu, HI",
+      "cyi": 9708,
+      "competition_id": 152,
+      "name": "St. Louis DanceSport",
+      "location": "St Louis, MO",
       "start_date": "2036-02-02",
       "end_date": "2036-02-02",
       "published": false
@@ -20946,19 +21243,19 @@
       "published": false
     },
     {
-      "cyi": 9881,
-      "competition_id": 56,
-      "name": "Dance Stars Festival",
-      "location": "San Jose, CA",
+      "cyi": 9807,
+      "competition_id": 161,
+      "name": "Patriot Dance Festival",
+      "location": "Boston, MA",
       "start_date": "2036-04-26",
       "end_date": "2036-04-26",
       "published": false
     },
     {
-      "cyi": 9807,
-      "competition_id": 161,
-      "name": "Patriot Dance Festival",
-      "location": "Boston, MA",
+      "cyi": 9881,
+      "competition_id": 56,
+      "name": "Dance Stars Festival",
+      "location": "San Jose, CA",
       "start_date": "2036-04-26",
       "end_date": "2036-04-26",
       "published": false
@@ -21000,15 +21297,6 @@
       "published": false
     },
     {
-      "cyi": 9847,
-      "competition_id": 29,
-      "name": "Pacific Grand Ball",
-      "location": "Seattle, WA",
-      "start_date": "2036-05-08",
-      "end_date": "2036-05-11",
-      "published": false
-    },
-    {
       "cyi": 9850,
       "competition_id": 103,
       "name": "Northcoast Dancesport Classic",
@@ -21018,12 +21306,21 @@
       "published": false
     },
     {
-      "cyi": 9857,
-      "competition_id": 111,
-      "name": "American Star Ball Championships",
-      "location": "Atlantic City, NJ",
-      "start_date": "2036-05-15",
-      "end_date": "2036-05-18",
+      "cyi": 9847,
+      "competition_id": 29,
+      "name": "Pacific Grand Ball",
+      "location": "Seattle, WA",
+      "start_date": "2036-05-08",
+      "end_date": "2036-05-11",
+      "published": false
+    },
+    {
+      "cyi": 9886,
+      "competition_id": 2,
+      "name": "Atlanta Open Dancesport Spectacular",
+      "location": "Atlanta, GA",
+      "start_date": "2036-05-08",
+      "end_date": "2036-05-10",
       "published": false
     },
     {
@@ -21036,12 +21333,12 @@
       "published": false
     },
     {
-      "cyi": 9917,
-      "competition_id": 146,
-      "name": "Las Vegas Classic",
-      "location": "Las Vegas, NV",
-      "start_date": "2036-05-17",
-      "end_date": "2036-05-17",
+      "cyi": 9857,
+      "competition_id": 111,
+      "name": "American Star Ball Championships",
+      "location": "Atlantic City, NJ",
+      "start_date": "2036-05-15",
+      "end_date": "2036-05-18",
       "published": false
     },
     {
@@ -21049,6 +21346,15 @@
       "competition_id": 158,
       "name": "Go Wild Minneapolis Dancesport",
       "location": "Minneapolis, MN",
+      "start_date": "2036-05-17",
+      "end_date": "2036-05-17",
+      "published": false
+    },
+    {
+      "cyi": 9917,
+      "competition_id": 146,
+      "name": "Las Vegas Classic",
+      "location": "Las Vegas, NV",
       "start_date": "2036-05-17",
       "end_date": "2036-05-17",
       "published": false
@@ -21369,15 +21675,6 @@
       "published": false
     },
     {
-      "cyi": 9955,
-      "competition_id": 120,
-      "name": "Ultimate Dancesport Challenge",
-      "location": "New Orleans, LA",
-      "start_date": "2036-09-18",
-      "end_date": "2036-09-20",
-      "published": false
-    },
-    {
       "cyi": 9951,
       "competition_id": 80,
       "name": "Cleveland Dancesport",
@@ -21391,6 +21688,15 @@
       "competition_id": 114,
       "name": "Smoky Mountain Invitational",
       "location": "Gatlinburg, TN",
+      "start_date": "2036-09-18",
+      "end_date": "2036-09-20",
+      "published": false
+    },
+    {
+      "cyi": 9955,
+      "competition_id": 120,
+      "name": "Ultimate Dancesport Challenge",
+      "location": "New Orleans, LA",
       "start_date": "2036-09-18",
       "end_date": "2036-09-20",
       "published": false
