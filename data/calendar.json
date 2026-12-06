@@ -10375,7 +10375,7 @@
       "location": "Houston, TX",
       "start_date": "2026-12-05",
       "end_date": "2026-12-05",
-      "published": false
+      "published": true
     },
     {
       "cyi": 1559,
@@ -11113,7 +11113,7 @@
       "competition_id": 35,
       "name": "International Grand Ball DanceSport Championships",
       "location": "Burlingame, CA",
-      "start_date": "2027-07-30",
+      "start_date": "2027-07-29",
       "end_date": "2027-08-01",
       "published": false
     },
@@ -21735,6 +21735,15 @@
       "location": "Irvine, CA",
       "start_date": "2036-10-09",
       "end_date": "2036-10-12",
+      "published": false
+    },
+    {
+      "cyi": 9967,
+      "competition_id": 91,
+      "name": "Phoenix Fall Festival",
+      "location": "Phoenix, AZ",
+      "start_date": "2036-10-11",
+      "end_date": "2036-10-11",
       "published": false
     },
     {
