@@ -10393,7 +10393,7 @@
       "location": "Orlando, FL",
       "start_date": "2026-12-09",
       "end_date": "2026-12-13",
-      "published": false
+      "published": true
     },
     {
       "cyi": 1354,
@@ -21733,6 +21733,15 @@
       "competition_id": 30,
       "name": "Elite Dancesport",
       "location": "Irvine, CA",
+      "start_date": "2036-10-09",
+      "end_date": "2036-10-12",
+      "published": false
+    },
+    {
+      "cyi": 9968,
+      "competition_id": 88,
+      "name": "Chicago Harvest Moon Ball DanceSport Championships",
+      "location": "Chicago, IL",
       "start_date": "2036-10-09",
       "end_date": "2036-10-12",
       "published": false
